@@ -144,9 +144,17 @@ export function SiteFooter({ brand }: SiteFooterProps) {
             © <span className="tabular-nums">{currentYear}</span>{" "}
             <span translate="no">{brand.agencyName}</span>. Brand, event &amp; higher-education creator management.
           </p>
-          <p>
-            Creator identities and private campaign records are never published without explicit authorization.
-          </p>
+          <div className="flex flex-col gap-1 sm:items-end">
+            <p>
+              Partner:{" "}
+              <span className="font-semibold text-ink" translate="no">
+                Atlantiz Technology
+              </span>
+            </p>
+            <p>
+              Creator identities and private campaign records are never published without explicit authorization.
+            </p>
+          </div>
         </div>
       </div>
     </footer>
