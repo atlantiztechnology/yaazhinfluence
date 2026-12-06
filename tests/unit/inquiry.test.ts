@@ -523,4 +523,15 @@ test("creative asset manifest checks real disk files and marks ungenerated asset
       assert.equal(entry.status, "pending");
     }
   }
+
+  // Simulate serverless runtime (e.g. Vercel) where `public/` is on CDN, not on disk.
+  const serverlessAvailability = getCreativeAssetAvailability(
+    path.join(process.cwd(), "nonexistent-serverless-root")
+  );
+  assert.equal(serverlessAvailability.counts.imagesReady, 20);
+  assert.equal(serverlessAvailability.counts.videosReady, 11);
+  assert.ok(serverlessAvailability.heroVideoClips.length > 0);
+  assert.ok(serverlessAvailability.heroMobileVideo);
+  assert.ok(serverlessAvailability.heroPoster);
+  assert.equal(serverlessAvailability.images["hero-creator-agency"]?.status, "pending");
 });

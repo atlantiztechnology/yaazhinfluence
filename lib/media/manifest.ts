@@ -1,5 +1,6 @@
 import fs from "node:fs";
 import path from "node:path";
+import rawManifestData from "@/creative-assets/manifest.json" with { type: "json" };
 
 export interface CreativeAssetEntry {
   id: string;
@@ -61,28 +62,48 @@ function toPublicUrl(filePath: string): string {
   return "/" + filePath.replace(/^public[\\/]/, "").replace(/\\/g, "/");
 }
 
-function checkFileExists(relativePath: string): boolean {
+function checkFileExists(relativePath: string, rootDir: string): boolean {
   try {
-    const resolved = path.join(/*turbopackIgnore: true*/ process.cwd(), relativePath);
+    const resolved = path.join(/*turbopackIgnore: true*/ rootDir, relativePath);
     return fs.existsSync(resolved) && fs.statSync(resolved).isFile();
   } catch {
     return false;
   }
 }
 
+function hasLocalMediaDirectory(
+  kind: "image" | "video",
+  rootDir: string
+): boolean {
+  try {
+    const sub = kind === "image" ? "images" : "videos";
+    const dirPath = path.join(/*turbopackIgnore: true*/ rootDir, "public", sub);
+    return fs.existsSync(dirPath) && fs.readdirSync(dirPath).length > 0;
+  } catch {
+    return false;
+  }
+}
+
 function loadRawManifest(): RawManifest {
-  const manifestPath = path.join(
-    process.cwd(),
-    "creative-assets",
-    "manifest.json"
+  return rawManifestData as unknown as RawManifest;
+}
+
+function pickPreferredFile(files: string[]): string | undefined {
+  return (
+    files.find((f) => f.endsWith("-1920.webp")) ??
+    files.find((f) => f.endsWith("-1280.webp")) ??
+    files.find((f) => f.endsWith("-1024.webp")) ??
+    files.find((f) => f.endsWith("-640.webp")) ??
+    files.find((f) => f.endsWith(".mp4")) ??
+    files[0]
   );
-  const raw = fs.readFileSync(manifestPath, "utf-8");
-  return JSON.parse(raw) as RawManifest;
 }
 
 function resolveBestExistingFile(
   item: RawManifestItem,
-  kind: "image" | "video"
+  kind: "image" | "video",
+  rootDir: string,
+  useLocalDiskCheck: boolean
 ): { existsOnDisk: boolean; publicUrl: string; existingFiles: string[] } {
   const candidates = new Set<string>();
 
@@ -92,6 +113,29 @@ function resolveBestExistingFile(
     for (const file of ordered) {
       candidates.add(file);
     }
+  }
+
+  if (!useLocalDiskCheck) {
+    // In serverless deployments (e.g., Vercel Edge/Lambda), `public/` is served
+    // via CDN and omitted from the function filesystem (`process.cwd()`).
+    // Fall back to verified `"generated"` entries recorded in creative-assets/manifest.json.
+    if (item.status === "generated" && candidates.size > 0) {
+      const list = [...candidates];
+      const preferred = pickPreferredFile(list);
+      if (preferred) {
+        return {
+          existsOnDisk: true,
+          publicUrl: toPublicUrl(preferred),
+          existingFiles: list.map(toPublicUrl),
+        };
+      }
+    }
+
+    return {
+      existsOnDisk: false,
+      publicUrl: toPublicUrl(item.output),
+      existingFiles: [],
+    };
   }
 
   candidates.add(item.output);
@@ -104,14 +148,10 @@ function resolveBestExistingFile(
     candidates.add(`${base}-640.webp`);
   }
 
-  const existingFiles = [...candidates].filter((rel) => checkFileExists(rel));
-  const preferred =
-    existingFiles.find((f) => f.endsWith("-1920.webp")) ??
-    existingFiles.find((f) => f.endsWith("-1280.webp")) ??
-    existingFiles.find((f) => f.endsWith("-1024.webp")) ??
-    existingFiles.find((f) => f.endsWith("-640.webp")) ??
-    existingFiles.find((f) => f.endsWith(".mp4")) ??
-    existingFiles[0];
+  const existingFiles = [...candidates].filter((rel) =>
+    checkFileExists(rel, rootDir)
+  );
+  const preferred = pickPreferredFile(existingFiles);
 
   if (preferred) {
     return {
@@ -130,16 +170,21 @@ function resolveBestExistingFile(
 
 /**
  * Inspects creative-assets/manifest.json against actual files in public/images and
- * public/videos so only genuinely existing assets are served by the UI.
+ * public/videos when locally mounted, or verified manifest entries in serverless
+ * runtimes where static `public/` assets are served from CDN.
  */
-export function getCreativeAssetAvailability(): CreativeAssetAvailability {
+export function getCreativeAssetAvailability(
+  rootDir: string = process.cwd()
+): CreativeAssetAvailability {
   const rawManifest = loadRawManifest();
   const images: Record<string, CreativeAssetEntry> = {};
   const videos: Record<string, CreativeAssetEntry> = {};
+  const checkImageDisk = hasLocalMediaDirectory("image", rootDir);
+  const checkVideoDisk = hasLocalMediaDirectory("video", rootDir);
 
   let imagesReady = 0;
   for (const item of rawManifest.images) {
-    const resolved = resolveBestExistingFile(item, "image");
+    const resolved = resolveBestExistingFile(item, "image", rootDir, checkImageDisk);
     if (resolved.existsOnDisk) imagesReady += 1;
     images[item.id] = {
       id: item.id,
@@ -159,7 +204,7 @@ export function getCreativeAssetAvailability(): CreativeAssetAvailability {
 
   let videosReady = 0;
   for (const item of rawManifest.videos) {
-    const resolved = resolveBestExistingFile(item, "video");
+    const resolved = resolveBestExistingFile(item, "video", rootDir, checkVideoDisk);
     if (resolved.existsOnDisk) videosReady += 1;
     videos[item.id] = {
       id: item.id,
