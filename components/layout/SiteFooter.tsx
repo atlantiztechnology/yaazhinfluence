@@ -1,5 +1,5 @@
 import Link from "next/link";
-import { ArrowUpRight, Mail, MessageSquare } from "lucide-react";
+import { ArrowUpRight, Mail, MessageSquare, Phone } from "lucide-react";
 import type { PublicBrandConfig } from "@/content/brand";
 
 const FOOTER_ROUTES = [
@@ -88,6 +88,18 @@ export function SiteFooter({ brand }: SiteFooterProps) {
                 </li>
               )}
 
+              {brand.phoneUrl && (
+                <li>
+                  <a
+                    href={brand.phoneUrl}
+                    className="inline-flex items-center gap-2 font-medium text-ink transition-editorial hover:text-cobalt-bright"
+                  >
+                    <Phone className="h-4 w-4 text-cobalt-bright" aria-hidden="true" />
+                    <span>{brand.phoneDisplay}</span>
+                  </a>
+                </li>
+              )}
+
               {brand.whatsappUrl && (
                 <li>
                   <a
@@ -97,13 +109,13 @@ export function SiteFooter({ brand }: SiteFooterProps) {
                     className="inline-flex items-center gap-2 font-medium text-ink transition-editorial hover:text-cobalt-bright"
                   >
                     <MessageSquare className="h-4 w-4 text-cobalt-bright" aria-hidden="true" />
-                    <span>{brand.whatsappDisplay ?? "WhatsApp Inquiry"}</span>
+                    <span>WhatsApp · {brand.whatsappDisplay ?? "Chat Direct"}</span>
                     <ArrowUpRight className="h-3.5 w-3.5 text-ink-muted" aria-hidden="true" />
                   </a>
                 </li>
               )}
 
-              {!brand.contactEmail && !brand.whatsappUrl && (
+              {!brand.contactEmail && !brand.phoneUrl && !brand.whatsappUrl && (
                 <li>
                   <Link
                     href="/contact"

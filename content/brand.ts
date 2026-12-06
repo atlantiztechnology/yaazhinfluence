@@ -3,6 +3,8 @@ export interface PublicBrandConfig {
   founderName: string | null;
   founderDisplayRef: string;
   contactEmail: string | null;
+  phoneUrl: string | null;
+  phoneDisplay: string | null;
   whatsappUrl: string | null;
   whatsappDisplay: string | null;
   serviceRegion: string | null;
@@ -10,6 +12,9 @@ export interface PublicBrandConfig {
   inquiryEnabled: boolean;
   isLocalTestMode: boolean;
 }
+
+const DEFAULT_CONTACT_EMAIL = "Yaazhinfluence@gmail.com";
+const DEFAULT_CONTACT_PHONE = "+91 99940 51133";
 
 const SIMPLE_EMAIL_REGEX = /^[^\s@<>]+@[^\s@<>]+\.[^\s@<>]+$/;
 
@@ -22,26 +27,47 @@ function parseContactEmail(raw: string | undefined): string | null {
 }
 
 function parseWhatsapp(raw: string | undefined): {
+  phoneUrl: string | null;
+  phoneDisplay: string | null;
   whatsappUrl: string | null;
   whatsappDisplay: string | null;
 } {
   const trimmed = raw?.trim();
   if (!trimmed || !/^[\d+\s()-]+$/.test(trimmed)) {
-    return { whatsappUrl: null, whatsappDisplay: null };
+    return {
+      phoneUrl: null,
+      phoneDisplay: null,
+      whatsappUrl: null,
+      whatsappDisplay: null,
+    };
   }
 
-  const digits = trimmed.replace(/\D/g, "");
+  let digits = trimmed.replace(/\D/g, "");
+  if (digits.length === 10 && /^[6-9]/.test(digits)) {
+    digits = `91${digits}`;
+  }
   if (digits.length < 8 || digits.length > 15) {
-    return { whatsappUrl: null, whatsappDisplay: null };
+    return {
+      phoneUrl: null,
+      phoneDisplay: null,
+      whatsappUrl: null,
+      whatsappDisplay: null,
+    };
   }
 
   const whatsappUrl = `https://wa.me/${digits}`;
-  let whatsappDisplay = `+${digits}`;
+  const phoneUrl = `tel:+${digits}`;
+  let display = `+${digits}`;
   if (digits.length === 12 && digits.startsWith("91")) {
-    whatsappDisplay = `+91 ${digits.slice(2, 7)} ${digits.slice(7)}`;
+    display = `+91 ${digits.slice(2, 7)} ${digits.slice(7)}`;
   }
 
-  return { whatsappUrl, whatsappDisplay };
+  return {
+    phoneUrl,
+    phoneDisplay: display,
+    whatsappUrl,
+    whatsappDisplay: display,
+  };
 }
 
 function parseSiteUrl(raw: string | undefined): string {
@@ -68,9 +94,13 @@ export function getPublicBrandConfig(): PublicBrandConfig {
   const agencyName = process.env.AGENCY_NAME?.trim() || "Yaazh Influence";
   const founderName = process.env.FOUNDER_NAME?.trim() || null;
   const founderDisplayRef = founderName ?? "our founder";
-  const contactEmail = parseContactEmail(process.env.AGENCY_CONTACT_EMAIL);
-  const { whatsappUrl, whatsappDisplay } = parseWhatsapp(
-    process.env.AGENCY_WHATSAPP_NUMBER
+  const rawEmail = process.env.AGENCY_CONTACT_EMAIL?.trim();
+  const contactEmail = parseContactEmail(
+    rawEmail ? rawEmail : DEFAULT_CONTACT_EMAIL
+  );
+  const rawWhatsapp = process.env.AGENCY_WHATSAPP_NUMBER?.trim();
+  const { phoneUrl, phoneDisplay, whatsappUrl, whatsappDisplay } = parseWhatsapp(
+    rawWhatsapp ? rawWhatsapp : DEFAULT_CONTACT_PHONE
   );
   const serviceRegion = process.env.SERVICE_REGION?.trim() || null;
   const siteUrl = parseSiteUrl(process.env.NEXT_PUBLIC_SITE_URL);
@@ -91,6 +121,8 @@ export function getPublicBrandConfig(): PublicBrandConfig {
     founderName,
     founderDisplayRef,
     contactEmail,
+    phoneUrl,
+    phoneDisplay,
     whatsappUrl,
     whatsappDisplay,
     serviceRegion,

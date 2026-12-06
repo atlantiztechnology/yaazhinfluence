@@ -9,6 +9,7 @@ import {
   Lock,
   Mail,
   MessageSquare,
+  Phone,
 } from "lucide-react";
 import type { PublicBrandConfig } from "@/content/brand";
 import {
@@ -237,7 +238,7 @@ export function InquiryForm({ brand, initialGoal }: InquiryFormProps) {
                 configured contact channels on this page.
               </p>
 
-              {(brand.contactEmail || brand.whatsappUrl) ? (
+              {(brand.contactEmail || brand.phoneUrl || brand.whatsappUrl) ? (
                 <div className="mt-6 flex flex-wrap gap-3">
                   {brand.contactEmail && (
                     <a
@@ -248,6 +249,15 @@ export function InquiryForm({ brand, initialGoal }: InquiryFormProps) {
                       <span>Email {brand.contactEmail}</span>
                     </a>
                   )}
+                  {brand.phoneUrl && (
+                    <a
+                      href={brand.phoneUrl}
+                      className="inline-flex items-center gap-2 rounded-xl border border-border-warm bg-canvas px-5 py-3 text-sm font-semibold text-ink transition-all hover:border-cobalt-bright/50"
+                    >
+                      <Phone className="h-4 w-4 text-cobalt-bright" aria-hidden="true" />
+                      <span>Call {brand.phoneDisplay}</span>
+                    </a>
+                  )}
                   {brand.whatsappUrl && (
                     <a
                       href={brand.whatsappUrl}
@@ -256,7 +266,7 @@ export function InquiryForm({ brand, initialGoal }: InquiryFormProps) {
                       className="inline-flex items-center gap-2 rounded-xl border border-border-warm bg-canvas px-5 py-3 text-sm font-semibold text-ink transition-all hover:border-cobalt-bright/50"
                     >
                       <MessageSquare className="h-4 w-4 text-cobalt-bright" aria-hidden="true" />
-                      <span>{brand.whatsappDisplay ?? "WhatsApp Inquiry"}</span>
+                      <span>WhatsApp · {brand.whatsappDisplay ?? "Inquiry"}</span>
                       <ArrowUpRight className="h-3.5 w-3.5" aria-hidden="true" />
                     </a>
                   )}
@@ -747,7 +757,7 @@ export function InquiryForm({ brand, initialGoal }: InquiryFormProps) {
               directories or automated sales queues.
             </p>
 
-            {(brand.contactEmail || brand.whatsappUrl) ? (
+            {(brand.contactEmail || brand.phoneUrl || brand.whatsappUrl) ? (
               <ul className="mt-5 space-y-3">
                 {brand.contactEmail && (
                   <li>
@@ -758,6 +768,24 @@ export function InquiryForm({ brand, initialGoal }: InquiryFormProps) {
                       <span className="flex min-w-0 items-center gap-2.5">
                         <Mail className="h-4 w-4 shrink-0 text-cobalt-bright" aria-hidden="true" />
                         <span className="truncate">{brand.contactEmail}</span>
+                      </span>
+                      <ArrowUpRight className="h-4 w-4 shrink-0" aria-hidden="true" />
+                    </a>
+                  </li>
+                )}
+
+                {brand.phoneUrl && (
+                  <li>
+                    <a
+                      href={brand.phoneUrl}
+                      className="flex items-center justify-between rounded-xl border border-border-warm bg-elevated px-4 py-3 text-sm font-semibold text-ink transition-all hover:border-cobalt-bright hover:text-cobalt-bright"
+                    >
+                      <span className="flex items-center gap-2.5">
+                        <Phone
+                          className="h-4 w-4 shrink-0 text-cobalt-bright"
+                          aria-hidden="true"
+                        />
+                        <span>Call {brand.phoneDisplay}</span>
                       </span>
                       <ArrowUpRight className="h-4 w-4 shrink-0" aria-hidden="true" />
                     </a>
@@ -777,7 +805,7 @@ export function InquiryForm({ brand, initialGoal }: InquiryFormProps) {
                           className="h-4 w-4 shrink-0 text-cobalt-bright"
                           aria-hidden="true"
                         />
-                        <span>{brand.whatsappDisplay ?? "WhatsApp Direct"}</span>
+                        <span>WhatsApp · {brand.whatsappDisplay ?? "Direct"}</span>
                       </span>
                       <ArrowUpRight className="h-4 w-4 shrink-0" aria-hidden="true" />
                     </a>

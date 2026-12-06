@@ -138,16 +138,18 @@ function buildValidPayload(overrides: Record<string, unknown> = {}) {
   };
 }
 
-test("brand config never invents missing fields and fails closed when unconfigured", () => {
+test("brand config preserves verified defaults and fails closed for unconfigured secrets", () => {
   clearRelevantEnv();
   const brand = getPublicBrandConfig();
 
   assert.equal(brand.agencyName, "Yaazh Influence");
   assert.equal(brand.founderName, null);
   assert.equal(brand.founderDisplayRef, "our founder");
-  assert.equal(brand.contactEmail, null);
-  assert.equal(brand.whatsappUrl, null);
-  assert.equal(brand.whatsappDisplay, null);
+  assert.equal(brand.contactEmail, "Yaazhinfluence@gmail.com");
+  assert.equal(brand.phoneUrl, "tel:+919994051133");
+  assert.equal(brand.phoneDisplay, "+91 99940 51133");
+  assert.equal(brand.whatsappUrl, "https://wa.me/919994051133");
+  assert.equal(brand.whatsappDisplay, "+91 99940 51133");
   assert.equal(brand.serviceRegion, null);
   assert.equal(brand.siteUrl, "http://localhost:3000");
   assert.equal(brand.inquiryEnabled, false);
