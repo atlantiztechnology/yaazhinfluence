@@ -22,7 +22,7 @@ export function SiteFooter({ brand }: SiteFooterProps) {
   const currentYear = new Date().getFullYear();
 
   return (
-    <footer className="border-t border-white/10 bg-obsidian text-ink">
+    <footer className="border-t border-border-warm bg-surface text-ink">
       <div className="mx-auto w-full max-w-[1360px] px-5 py-14 sm:px-8 lg:px-12 lg:py-16">
         <div className="grid grid-cols-1 gap-10 md:grid-cols-12 md:gap-8">
           <div className="md:col-span-5">
@@ -45,7 +45,7 @@ export function SiteFooter({ brand }: SiteFooterProps) {
             </p>
 
             {brand.serviceRegion && (
-              <p className="mt-4 inline-flex items-center gap-2 rounded-full border border-white/15 bg-white/5 px-3 py-1 text-xs font-medium text-ink">
+              <p className="mt-4 inline-flex items-center gap-2 rounded-full border border-border-warm bg-elevated px-3 py-1 text-xs font-medium text-ink">
                 <span className="h-1.5 w-1.5 rounded-full bg-spark" aria-hidden="true" />
                 <span>Service Region: {brand.serviceRegion}</span>
               </p>
@@ -61,7 +61,7 @@ export function SiteFooter({ brand }: SiteFooterProps) {
                 <li key={route.href}>
                   <Link
                     href={route.href}
-                    className="inline-flex items-center text-ink-muted transition-editorial hover:text-white"
+                    className="inline-flex items-center text-ink-muted transition-editorial hover:text-cobalt-bright"
                   >
                     {route.label}
                   </Link>
@@ -119,7 +119,7 @@ export function SiteFooter({ brand }: SiteFooterProps) {
                 <li>
                   <Link
                     href="/contact"
-                    className="inline-flex items-center gap-1.5 font-semibold text-white underline decoration-cobalt-bright underline-offset-4 transition-editorial hover:text-cobalt-bright"
+                    className="inline-flex items-center gap-1.5 font-semibold text-ink underline decoration-cobalt-bright underline-offset-4 transition-editorial hover:text-cobalt-bright"
                   >
                     <span>Discuss a creator campaign</span>
                     <ArrowUpRight className="h-3.5 w-3.5" aria-hidden="true" />
@@ -130,7 +130,7 @@ export function SiteFooter({ brand }: SiteFooterProps) {
               <li className="pt-1">
                 <Link
                   href="/contact#privacy-notice"
-                  className="inline-flex items-center text-ink-muted underline decoration-white/25 underline-offset-4 transition-editorial hover:text-white"
+                  className="inline-flex items-center text-ink-muted underline decoration-border-warm underline-offset-4 transition-editorial hover:text-cobalt-bright"
                 >
                   Privacy Notice &amp; Inquiry Handling
                 </Link>
@@ -139,7 +139,7 @@ export function SiteFooter({ brand }: SiteFooterProps) {
           </div>
         </div>
 
-        <div className="mt-12 border-t border-white/10 pt-6 text-xs text-ink-muted">
+        <div className="mt-12 border-t border-border-warm pt-6 text-xs text-ink-muted">
           <p>
             © <span className="tabular-nums">{currentYear}</span>{" "}
             <span translate="no">{brand.agencyName}</span>. Brand, event &amp; higher-education creator management.

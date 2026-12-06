@@ -190,7 +190,7 @@ export function WorkShowcase({
                     aria-pressed={isActive}
                     onClick={() => handleFilterChange(option.value)}
                     className={`relative z-10 inline-flex items-center rounded-full px-4 py-2 text-sm font-semibold transition-colors duration-200 whitespace-nowrap touch-manipulation ${
-                      isActive ? "text-white" : "text-ink-muted hover:text-white"
+                      isActive ? "text-white" : "text-ink-muted hover:text-ink"
                     }`}
                   >
                     {isActive && (

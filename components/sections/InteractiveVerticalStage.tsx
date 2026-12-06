@@ -130,12 +130,12 @@ export function InteractiveVerticalStage({
           </div>
         </LayoutGroup>
 
-        {/* Scrubbed Dark Stage Panel with Animated Content + Video Theater */}
+        {/* Scrubbed Stage Panel with Theme-Aware Studio Surface + Video Theater */}
         <GsapScrubStage className="mt-6">
           <MagicCard
             beam
-            spotlightColor="rgba(41, 73, 255, 0.18)"
-            className="rounded-3xl border border-white/15 bg-obsidian p-6 text-ink shadow-[0_28px_72px_rgba(0,0,0,0.45)] sm:p-8 lg:p-10"
+            spotlightColor="rgba(29, 78, 216, 0.12)"
+            className="rounded-3xl border border-[var(--stage-border)] bg-[var(--stage-bg)] p-6 text-[var(--stage-ink)] shadow-[0_24px_64px_rgba(15,23,42,0.08)] sm:p-8 lg:p-10"
           >
             <div
               data-testid="vertical-stage-active"
@@ -161,31 +161,31 @@ export function InteractiveVerticalStage({
                       <span className="rounded-full bg-cobalt px-3 py-1 text-xs font-bold text-white">
                         {active.label}
                       </span>
-                      <span className="rounded-full border border-white/20 bg-white/10 px-3 py-1 text-xs font-medium text-white/90">
+                      <span className="rounded-full border border-[var(--stage-border)] bg-[var(--stage-card)] px-3 py-1 text-xs font-medium text-[var(--stage-muted)]">
                         {active.badge}
                       </span>
                     </div>
 
-                    <h3 className="mt-5 font-display text-[clamp(1.5rem,2.6vw,2.25rem)] font-bold leading-[1.12] tracking-[-0.025em] text-white text-balance">
+                    <h3 className="mt-5 font-display text-[clamp(1.5rem,2.6vw,2.25rem)] font-bold leading-[1.12] tracking-[-0.025em] text-[var(--stage-ink)] text-balance">
                       {active.headline}
                     </h3>
 
-                    <p className="mt-4 text-sm leading-relaxed text-white/80 sm:text-base">
+                    <p className="mt-4 text-sm leading-relaxed text-[var(--stage-muted)] sm:text-base">
                       {active.summary}
                     </p>
 
-                    <div className="mt-5 rounded-2xl border border-white/12 bg-white/[0.04] p-4">
-                      <p className="text-[11px] font-semibold uppercase tracking-[0.09em] text-[#8EA2FF]">
+                    <div className="mt-5 rounded-2xl border border-[var(--stage-border)] bg-[var(--stage-card)] p-4">
+                      <p className="text-[11px] font-semibold uppercase tracking-[0.09em] text-cobalt-bright">
                         Designed For: {active.whoItIsFor}
                       </p>
                       <ul className="mt-3 space-y-2.5">
                         {active.highlights.map((bullet) => (
                           <li
                             key={bullet}
-                            className="flex items-start gap-2.5 text-sm leading-snug text-white/90"
+                            className="flex items-start gap-2.5 text-sm leading-snug text-[var(--stage-ink)]"
                           >
                             <CheckCircle2
-                              className="mt-0.5 h-4 w-4 shrink-0 text-[#FF5436]"
+                              className="mt-0.5 h-4 w-4 shrink-0 text-spark"
                               aria-hidden="true"
                             />
                             <span>{bullet}</span>
@@ -197,16 +197,16 @@ export function InteractiveVerticalStage({
                     <div className="mt-6 flex flex-wrap items-center gap-4">
                       <MagneticLink
                         href={`/contact?goal=${active.goalParam}`}
-                        className="inline-flex items-center gap-2 rounded-full bg-cobalt px-6 py-3 text-sm font-semibold text-white shadow-[0_12px_30px_rgba(36,64,255,0.35)] transition-colors hover:bg-cobalt-hover touch-manipulation"
+                        className="inline-flex items-center gap-2 rounded-full bg-cobalt px-6 py-3 text-sm font-semibold text-white shadow-[0_12px_30px_rgba(36,64,255,0.28)] transition-colors hover:bg-cobalt-hover touch-manipulation"
                       >
                         <span>{active.ctaLabel}</span>
                         <ArrowRight className="h-4 w-4" aria-hidden="true" />
                       </MagneticLink>
                       <Link
                         href={`/services#${active.goalParam === "other" ? "events" : active.goalParam}`}
-                        className="inline-flex items-center gap-1.5 text-sm font-semibold text-white/85 underline decoration-white/30 underline-offset-4 transition-colors hover:text-white"
+                        className="inline-flex items-center gap-1.5 text-sm font-semibold text-[var(--stage-ink)] underline decoration-[var(--stage-border)] underline-offset-4 transition-colors hover:text-cobalt-bright"
                       >
-                        <Layers className="h-4 w-4 text-[#8EA2FF]" aria-hidden="true" />
+                        <Layers className="h-4 w-4 text-cobalt-bright" aria-hidden="true" />
                         <span>View full deliverable scope</span>
                       </Link>
                     </div>
@@ -227,7 +227,7 @@ export function InteractiveVerticalStage({
                         ? { duration: 0 }
                         : { duration: 0.35, ease: EASE_ENTRANCE }
                     }
-                    className="overflow-hidden rounded-2xl border border-white/15 bg-[#080C15] p-3"
+                    className="overflow-hidden rounded-2xl border border-[var(--stage-border)] bg-[var(--stage-card)] p-3"
                   >
                     {activeImage ? (
                       <ServiceVideoPreview
@@ -238,16 +238,16 @@ export function InteractiveVerticalStage({
                         blurDataURL={activeImage.blurDataURL}
                         videoSrc={activeVideo?.existsOnDisk ? activeVideo.publicUrl : null}
                         label={active.label}
-                        aspectClass="aspect-[16/9] rounded-xl border-white/10"
+                        aspectClass="aspect-[16/9] rounded-xl border-border-subtle"
                       />
                     ) : (
-                      <div className="flex aspect-[16/9] w-full items-center justify-center rounded-xl border border-white/10 bg-[#0F172A] p-6 text-center text-sm text-white/75">
+                      <div className="flex aspect-[16/9] w-full items-center justify-center rounded-xl border border-border-subtle bg-surface p-6 text-center text-sm text-ink-muted">
                         {active.label} showcase frame
                       </div>
                     )}
-                    <div className="mt-3 flex flex-wrap items-center justify-between gap-2 px-1.5 pb-1 text-xs text-white/75">
+                    <div className="mt-3 flex flex-wrap items-center justify-between gap-2 px-1.5 pb-1 text-xs text-[var(--stage-muted)]">
                       <span>{active.governanceNote}</span>
-                      <span className="rounded-full border border-white/15 px-2.5 py-0.5 text-[11px] font-medium text-white/85">
+                      <span className="rounded-full border border-[var(--stage-border)] px-2.5 py-0.5 text-[11px] font-medium text-[var(--stage-ink)]">
                         Illustrative Visual Plate
                       </span>
                     </div>

@@ -304,12 +304,12 @@ export default async function HomePage() {
                   }
                   className={`flex h-full flex-col justify-between rounded-3xl border p-6 transition-editorial ${
                     idx === 0
-                      ? "border-cobalt/50 bg-obsidian text-ink shadow-[0_14px_40px_rgba(41,73,255,0.16)]"
-                      : "border-border-warm bg-elevated text-ink hover:border-cobalt-bright/50"
+                      ? "border-cobalt/50 bg-elevated text-ink shadow-[0_14px_40px_rgba(36,64,255,0.12)]"
+                      : "border-border-warm bg-elevated text-ink hover:border-cobalt-bright/50 shadow-[0_8px_24px_rgba(15,23,42,0.04)]"
                   }`}
                 >
                   <div className="relative z-10">
-                    <div className="flex items-center justify-between border-b border-white/12 pb-3.5">
+                    <div className="flex items-center justify-between border-b border-border-subtle pb-3.5">
                       <span className="tabular-nums font-display text-xs font-bold text-cobalt-bright">
                         Track {service.index}
                       </span>
@@ -320,7 +320,7 @@ export default async function HomePage() {
 
                     <p
                       className={`mt-3 text-[11px] font-semibold uppercase tracking-[0.08em] ${
-                        idx === 0 ? "text-[#FF8C75]" : "text-cobalt-bright"
+                        idx === 0 ? "text-spark" : "text-cobalt-bright"
                       }`}
                     >
                       {service.verticalTag}
@@ -333,7 +333,7 @@ export default async function HomePage() {
                     </p>
                   </div>
 
-                  <div className="relative z-10 mt-6 border-t border-white/12 pt-4">
+                  <div className="relative z-10 mt-6 border-t border-border-subtle pt-4">
                     <p className="text-xs font-semibold text-ink-muted">
                       Measurement focus
                     </p>
@@ -549,7 +549,7 @@ export default async function HomePage() {
       </section>
 
       {/* Final Conversion Band */}
-      <section className="cobalt-grid-bg bg-obsidian py-16 text-ink md:py-24">
+      <section className="cobalt-grid-bg border-t border-border-warm bg-surface py-16 text-ink md:py-24">
         <div className="mx-auto w-full max-w-[1360px] px-5 sm:px-8 lg:px-12">
           <EditorialReveal className="grid grid-cols-1 gap-8 lg:grid-cols-12 lg:items-center">
             <div className="lg:col-span-8">
@@ -589,7 +589,7 @@ export default async function HomePage() {
               </MagneticLink>
               <Link
                 href="/about"
-                className="inline-flex items-center rounded-full border border-white/25 bg-white/5 px-5 py-3.5 text-sm font-semibold text-ink transition-editorial hover:border-white hover:bg-white/10 touch-manipulation"
+                className="inline-flex items-center rounded-full border border-border-warm bg-elevated px-5 py-3.5 text-sm font-semibold text-ink transition-editorial hover:border-cobalt-bright hover:bg-canvas touch-manipulation"
               >
                 About Our Approach
               </Link>

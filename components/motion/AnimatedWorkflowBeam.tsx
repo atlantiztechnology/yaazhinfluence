@@ -43,18 +43,18 @@ export function AnimatedWorkflowBeam({ className = "" }: { className?: string })
 
   return (
     <div
-      className={`relative overflow-hidden rounded-3xl border border-white/15 bg-[#0E1525] p-6 text-white shadow-[0_24px_64px_rgba(10,14,23,0.38)] sm:p-8 ${className}`}
+      className={`relative overflow-hidden rounded-3xl border border-[var(--stage-border)] bg-[var(--stage-panel)] p-6 text-[var(--stage-ink)] shadow-[0_24px_64px_rgba(15,23,42,0.08)] sm:p-8 ${className}`}
     >
       <BorderBeam durationSeconds={8} />
 
-      <div className="relative z-10 flex flex-wrap items-center justify-between gap-2 border-b border-white/10 pb-4">
+      <div className="relative z-10 flex flex-wrap items-center justify-between gap-2 border-b border-border-subtle pb-4">
         <div className="flex items-center gap-2">
-          <span className="h-2 w-2 rounded-full bg-[#FF5436]" aria-hidden="true" />
-          <p className="text-xs font-semibold uppercase tracking-[0.1em] text-white/80">
+          <span className="h-2 w-2 rounded-full bg-spark" aria-hidden="true" />
+          <p className="text-xs font-semibold uppercase tracking-[0.1em] text-[var(--stage-muted)]">
             Campaign Operating Spine
           </p>
         </div>
-        <span className="rounded-full border border-cobalt/40 bg-cobalt/20 px-3 py-1 text-[11px] font-semibold text-white">
+        <span className="rounded-full border border-cobalt/35 bg-cobalt-soft px-3 py-1 text-[11px] font-semibold text-cobalt-bright">
           Brands · Events · College Core
         </span>
       </div>
@@ -68,16 +68,16 @@ export function AnimatedWorkflowBeam({ className = "" }: { className?: string })
             return (
               <div
                 key={node.label}
-                className="flex items-center gap-3 rounded-xl border border-white/12 bg-white/[0.04] px-3.5 py-2.5"
+                className="flex items-center gap-3 rounded-xl border border-[var(--stage-border)] bg-[var(--stage-card)] px-3.5 py-2.5"
               >
-                <span className="inline-flex h-8 w-8 shrink-0 items-center justify-center rounded-lg bg-cobalt/25 text-[#8EA2FF]">
+                <span className="inline-flex h-8 w-8 shrink-0 items-center justify-center rounded-lg bg-cobalt-soft text-cobalt-bright">
                   <Icon className="h-4 w-4" aria-hidden="true" />
                 </span>
                 <div className="min-w-0">
-                  <p className="truncate font-display text-xs font-bold text-white">
+                  <p className="truncate font-display text-xs font-bold text-[var(--stage-ink)]">
                     {node.label}
                   </p>
-                  <p className="truncate text-[11px] text-white/65">{node.sub}</p>
+                  <p className="truncate text-[11px] text-[var(--stage-muted)]">{node.sub}</p>
                 </div>
               </div>
             );
@@ -94,27 +94,27 @@ export function AnimatedWorkflowBeam({ className = "" }: { className?: string })
           >
             <path
               d="M 10 20 C 80 20, 90 60, 130 60"
-              stroke="rgba(255,255,255,0.16)"
+              stroke="var(--beam-track)"
               strokeWidth="1.5"
             />
             <path
               d="M 10 60 L 130 60"
-              stroke="rgba(255,255,255,0.16)"
+              stroke="var(--beam-track)"
               strokeWidth="1.5"
             />
             <path
               d="M 10 100 C 80 100, 90 60, 130 60"
-              stroke="rgba(255,255,255,0.16)"
+              stroke="var(--beam-track)"
               strokeWidth="1.5"
             />
             <path
               d="M 130 60 C 175 60, 185 32, 250 32"
-              stroke="rgba(255,255,255,0.16)"
+              stroke="var(--beam-track)"
               strokeWidth="1.5"
             />
             <path
               d="M 130 60 C 175 60, 185 88, 250 88"
-              stroke="rgba(255,255,255,0.16)"
+              stroke="var(--beam-track)"
               strokeWidth="1.5"
             />
 
@@ -184,16 +184,16 @@ export function AnimatedWorkflowBeam({ className = "" }: { className?: string })
             return (
               <div
                 key={node.label}
-                className="flex items-center gap-3 rounded-xl border border-white/12 bg-white/[0.04] px-3.5 py-3"
+                className="flex items-center gap-3 rounded-xl border border-[var(--stage-border)] bg-[var(--stage-card)] px-3.5 py-3"
               >
-                <span className="inline-flex h-8 w-8 shrink-0 items-center justify-center rounded-lg bg-[#FF5436]/20 text-[#FF8A75]">
+                <span className="inline-flex h-8 w-8 shrink-0 items-center justify-center rounded-lg bg-spark/15 text-spark">
                   <Icon className="h-4 w-4" aria-hidden="true" />
                 </span>
                 <div className="min-w-0">
-                  <p className="truncate font-display text-xs font-bold text-white">
+                  <p className="truncate font-display text-xs font-bold text-[var(--stage-ink)]">
                     {node.label}
                   </p>
-                  <p className="truncate text-[11px] text-white/65">{node.sub}</p>
+                  <p className="truncate text-[11px] text-[var(--stage-muted)]">{node.sub}</p>
                 </div>
               </div>
             );

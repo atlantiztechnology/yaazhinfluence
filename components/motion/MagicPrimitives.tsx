@@ -180,7 +180,7 @@ export function ScrollVelocityRibbon({
 
   return (
     <div
-      className={`relative overflow-hidden border-y border-white/10 bg-[#070B13] py-5 text-ivory ${className}`}
+      className={`relative overflow-hidden border-y border-border-warm bg-surface py-5 text-ink ${className}`}
     >
       <motion.div
         style={shouldReduceMotion ? undefined : { skewX }}
@@ -192,11 +192,11 @@ export function ScrollVelocityRibbon({
               <span
                 key={`p-${item}-${idx}`}
                 aria-hidden={idx >= primaryItems.length}
-                className={`inline-flex shrink-0 items-center gap-3 font-display text-sm font-semibold tracking-tight text-white/90 sm:text-base ${
+                className={`inline-flex shrink-0 items-center gap-3 font-display text-sm font-semibold tracking-tight text-ink sm:text-base ${
                   idx >= primaryItems.length ? "motion-reduce:hidden" : ""
                 }`}
               >
-                <span className="h-2 w-2 rounded-full bg-[#FF5436]" aria-hidden="true" />
+                <span className="h-2 w-2 rounded-full bg-spark" aria-hidden="true" />
                 <span>{item}</span>
               </span>
             ))}
@@ -211,11 +211,11 @@ export function ScrollVelocityRibbon({
               <span
                 key={`s-${item}-${idx}`}
                 aria-hidden={idx >= secondaryItems.length}
-                className={`inline-flex shrink-0 items-center gap-3 text-xs font-semibold uppercase tracking-[0.12em] text-white/60 ${
+                className={`inline-flex shrink-0 items-center gap-3 text-xs font-semibold uppercase tracking-[0.12em] text-ink-muted ${
                   idx >= secondaryItems.length ? "motion-reduce:hidden" : ""
                 }`}
               >
-                <span className="h-1.5 w-1.5 rounded-full bg-[#2440FF]" aria-hidden="true" />
+                <span className="h-1.5 w-1.5 rounded-full bg-cobalt" aria-hidden="true" />
                 <span>{item}</span>
               </span>
             ))}

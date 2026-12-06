@@ -101,8 +101,8 @@ export function ServicesExplorer({
                     onFocusCapture={() => setHighlightedId(offering.id)}
                     className={`relative flex h-full flex-col justify-between overflow-hidden rounded-3xl border p-6 sm:p-8 transition-editorial ${
                       isDark
-                        ? "border-cobalt/50 bg-obsidian text-ink shadow-[0_18px_48px_rgba(41,73,255,0.16)]"
-                        : "border-border-warm bg-elevated text-ink"
+                        ? "border-cobalt/50 bg-elevated text-ink shadow-[0_18px_48px_rgba(36,64,255,0.12)]"
+                        : "border-border-warm bg-elevated text-ink shadow-[0_12px_32px_rgba(15,23,42,0.05)]"
                     } ${
                       isHighlighted
                         ? "ring-2 ring-cobalt-bright ring-offset-2 ring-offset-canvas"
@@ -122,7 +122,7 @@ export function ServicesExplorer({
                           >
                             Track {offering.index}
                           </span>
-                          <span className="rounded-full border border-white/15 bg-white/5 px-3 py-1 text-xs font-medium text-ink-muted">
+                          <span className="rounded-full border border-border-warm bg-surface px-3 py-1 text-xs font-medium text-ink-muted">
                             {visual.tag}
                           </span>
                         </div>
@@ -139,7 +139,7 @@ export function ServicesExplorer({
                         {offering.subtitle}
                       </p>
 
-                      <div className="mt-5 rounded-2xl border border-white/12 bg-white/[0.04] p-4">
+                      <div className="mt-5 rounded-2xl border border-border-subtle bg-surface/75 p-4">
                         <p className="text-xs font-semibold text-cobalt-bright">
                           Who It Is For
                         </p>
@@ -150,7 +150,7 @@ export function ServicesExplorer({
 
                       {/* Deliverables & Measurement (always visible for touch parity) */}
                       <div className="mt-5 grid grid-cols-1 gap-4 sm:grid-cols-2">
-                        <div className="rounded-2xl border border-white/12 bg-white/[0.04] p-4">
+                        <div className="rounded-2xl border border-border-subtle bg-surface/75 p-4">
                           <h4 className="font-display text-xs font-bold uppercase tracking-[0.06em] text-ink">
                             What We Deliver
                           </h4>
@@ -167,7 +167,7 @@ export function ServicesExplorer({
                           </ul>
                         </div>
 
-                        <div className="rounded-2xl border border-white/12 bg-white/[0.04] p-4">
+                        <div className="rounded-2xl border border-border-subtle bg-surface/75 p-4">
                           <h4 className="font-display text-xs font-bold uppercase tracking-[0.06em] text-ink">
                             What We Measure
                           </h4>
@@ -190,7 +190,7 @@ export function ServicesExplorer({
                         className={`mt-4 rounded-2xl border p-4 transition-editorial ${
                           isHighlighted
                             ? "border-cobalt/45 bg-cobalt-soft/55"
-                            : "border-white/12 bg-surface/75"
+                            : "border-border-subtle bg-surface/75"
                         }`}
                       >
                         <div className="flex flex-col gap-4 sm:flex-row sm:items-center">
@@ -229,8 +229,8 @@ export function ServicesExplorer({
                         aria-pressed={isHighlighted}
                         className={`inline-flex items-center gap-2 rounded-full border px-4 py-2 text-xs font-semibold transition-editorial touch-manipulation ${
                           isHighlighted
-                            ? "border-cobalt-bright bg-cobalt-soft text-cobalt-bright"
-                            : "border-white/20 bg-white/5 text-ink hover:border-white/40"
+                            ? "border-cobalt bg-cobalt text-white"
+                            : "border-border-warm bg-surface text-ink hover:border-cobalt-bright"
                         }`}
                       >
                         <Eye className="h-3.5 w-3.5" aria-hidden="true" />
@@ -281,7 +281,7 @@ export function ServicesExplorer({
               y1="6"
               x2="960"
               y2="6"
-              stroke="rgba(255,255,255,0.16)"
+              stroke="var(--beam-track)"
               strokeWidth="2"
               strokeDasharray="6 6"
             />
@@ -290,7 +290,7 @@ export function ServicesExplorer({
               y1="6"
               x2="960"
               y2="6"
-              stroke="#8CA4FF"
+              stroke="var(--cobalt-bright)"
               strokeWidth="2.5"
               initial={shouldReduceMotion ? { pathLength: 1 } : { pathLength: 0 }}
               whileInView={{ pathLength: 1 }}

@@ -11,13 +11,22 @@
   --cobalt-hover: #1D3AE6;
   --cobalt-soft: #17234B;
   --cobalt-bright: #8CA4FF;
-  --spark: #FF5436;
+  --spark: #FF6B52;
   --border-subtle: rgba(255, 255, 255, 0.08);
   --border-warm: rgba(255, 255, 255, 0.16);
   --success: #6EE7B7;
   --success-bg: #09271D;
   --error: #FCA5A5;
   --error-bg: #2C0F14;
+
+  /* Dedicated showcase stage tokens (Dark Obsidian default) */
+  --stage-bg: #050811;
+  --stage-panel: #0E1525;
+  --stage-card: rgba(255, 255, 255, 0.045);
+  --stage-border: rgba(255, 255, 255, 0.15);
+  --stage-ink: #F4F7FF;
+  --stage-muted: #B6C2DC;
+  --beam-track: rgba(255, 255, 255, 0.16);
 
   /* Compatibility aliases */
   --bg-ivory: var(--canvas);
@@ -52,34 +61,50 @@ html {
 }
 
 :root[data-theme="light"] {
-  --canvas: #E9EEF8;
-  --surface: #DCE4F3;
-  --elevated: #F5F7FC;
-  --obsidian: #070B14;
-  --ink: #0A0E17;
-  --ink-muted: #434E66;
-  --cobalt: #2440FF;
-  --cobalt-hover: #1931D8;
-  --cobalt-soft: #DCE3FF;
-  --cobalt-bright: #1D3AE6;
-  --spark: #FF5436;
-  --border-subtle: #CFD8EA;
-  --border-warm: #BAC6DF;
+  color-scheme: light;
+  --canvas: #F8FAFC;
+  --surface: #F1F5F9;
+  --elevated: #FFFFFF;
+  --obsidian: #0B1224;
+  --ink: #0F172A;
+  --ink-muted: #475569;
+  --cobalt: #1D4ED8;
+  --cobalt-hover: #1E40AF;
+  --cobalt-soft: #DBEAFE;
+  --cobalt-bright: #1D4ED8;
+  --spark: #C23B22;
+  --border-subtle: #E2E8F0;
+  --border-warm: #CBD5E1;
   --success: #146C43;
   --success-bg: #ECF7F1;
   --error: #B42318;
   --error-bg: #FEF3F2;
+
+  /* Dedicated Light Theme showcase stage tokens */
+  --stage-bg: #FFFFFF;
+  --stage-panel: #FFFFFF;
+  --stage-card: #F8FAFC;
+  --stage-border: #CBD5E1;
+  --stage-ink: #0F172A;
+  --stage-muted: #475569;
+  --beam-track: #CBD5E1;
 }
 
 :root[data-theme="light"] .studio-grid-bg {
   background-image:
-    radial-gradient(ellipse 75% 55% at 65% -10%, rgba(36, 64, 255, 0.14), transparent 70%),
-    linear-gradient(to right, rgba(10, 14, 23, 0.05) 1px, transparent 1px),
-    linear-gradient(to bottom, rgba(10, 14, 23, 0.05) 1px, transparent 1px);
+    radial-gradient(ellipse 75% 55% at 65% -10%, rgba(29, 78, 216, 0.09), transparent 70%),
+    linear-gradient(to right, rgba(15, 23, 42, 0.045) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(15, 23, 42, 0.045) 1px, transparent 1px);
   background-size: 100% 100%, 48px 48px, 48px 48px;
 }
 
-:root[data-theme="light"] .cobalt-grid-bg,
+:root[data-theme="light"] .cobalt-grid-bg {
+  background-image:
+    radial-gradient(ellipse 70% 55% at 20% 15%, rgba(29, 78, 216, 0.11), transparent 68%),
+    radial-gradient(circle, rgba(15, 23, 42, 0.08) 1px, transparent 1px);
+  background-size: 100% 100%, 24px 24px;
+}
+
 :root[data-theme="light"] .bg-obsidian {
   color: #F4F7FF;
   --ink: #F4F7FF;

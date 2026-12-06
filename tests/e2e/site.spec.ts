@@ -761,6 +761,25 @@ test.describe("Motion UI enhancements & interactive feedback", () => {
     await toggle.click();
 
     await expect(page.locator("html")).toHaveAttribute("data-theme", "light");
+    const homeLightAxe = await new AxeBuilder({ page })
+      .withTags(["wcag2a", "wcag2aa", "wcag21a", "wcag21aa"])
+      .analyze();
+    expect(homeLightAxe.violations, "0 light theme axe violations on /").toEqual([]);
+
+    await page.goto("/about", { waitUntil: "networkidle" });
+    await expect(page.locator("html")).toHaveAttribute("data-theme", "light");
+    const aboutLightAxe = await new AxeBuilder({ page })
+      .withTags(["wcag2a", "wcag2aa", "wcag21a", "wcag21aa"])
+      .analyze();
+    expect(aboutLightAxe.violations, "0 light theme axe violations on /about").toEqual([]);
+
+    await page.goto("/services", { waitUntil: "networkidle" });
+    await expect(page.locator("html")).toHaveAttribute("data-theme", "light");
+    const servicesLightAxe = await new AxeBuilder({ page })
+      .withTags(["wcag2a", "wcag2aa", "wcag21a", "wcag21aa"])
+      .analyze();
+    expect(servicesLightAxe.violations, "0 light theme axe violations on /services").toEqual([]);
+
     await toggle.click();
     await expect(page.locator("html")).toHaveAttribute("data-theme", "dark");
   });

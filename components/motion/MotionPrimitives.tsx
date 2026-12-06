@@ -286,18 +286,18 @@ export function Marquee({
 }) {
   return (
     <div
-      className={`group relative overflow-hidden border-y border-white/10 bg-obsidian py-4 text-ink ${className}`}
+      className={`group relative overflow-hidden border-y border-border-warm bg-surface py-4 text-ink ${className}`}
     >
       <div className="flex w-max animate-[marquee_32s_linear_infinite] items-center gap-8 group-hover:[animation-play-state:paused] motion-reduce:w-full motion-reduce:animate-none motion-reduce:flex-wrap motion-reduce:justify-center motion-reduce:gap-4 motion-reduce:px-5">
         {[...items, ...items].map((item, idx) => (
           <span
             key={`${item}-${idx}`}
             aria-hidden={idx >= items.length}
-            className={`inline-flex shrink-0 items-center gap-3 font-display text-sm font-semibold tracking-tight text-ink/90 sm:text-base ${
+            className={`inline-flex shrink-0 items-center gap-3 font-display text-sm font-semibold tracking-tight text-ink sm:text-base ${
               idx >= items.length ? "motion-reduce:hidden" : ""
             }`}
           >
-            <span className="h-1.5 w-1.5 rounded-full bg-[#FF5436]" aria-hidden="true" />
+            <span className="h-1.5 w-1.5 rounded-full bg-spark" aria-hidden="true" />
             <span>{item}</span>
           </span>
         ))}
@@ -353,11 +353,11 @@ function HighlightWord({
 }) {
   const start = index / total;
   const end = Math.min(1, start + 1 / Math.max(4, total * 0.45));
-  const color = useTransform(progress, [start, end], ["#8A99BA", "#F4F7FF"]);
+  const opacity = useTransform(progress, [start, end], [0.62, 1]);
 
   return (
     <motion.span
-      style={reduceMotion ? undefined : { color }}
+      style={reduceMotion ? undefined : { opacity }}
       className="inline-block text-ink"
     >
       {word}
