@@ -1,0 +1,15 @@
+{
+  "id": "video-hero-learning",
+  "type": "video",
+  "status": "generated",
+  "sha256": "fd710e9f726a2d284aae2d3314e314c7a365215a5e715473e7eb14b6efcbd22b",
+  "source": "video-hero-learning.mp4",
+  "outputs": [
+    "public/videos/hero-learning.mp4"
+  ],
+  "warnings": [
+    "ffmpeg not on PATH: copied source MP4 directly without WebM/poster transcode"
+  ],
+  "agent": "lane-a",
+  "at": "2026-12-03T19:02:27.880Z"
+}

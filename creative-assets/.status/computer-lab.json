@@ -1,0 +1,19 @@
+{
+  "id": "computer-lab",
+  "type": "image",
+  "status": "generated",
+  "sha256": "0124083befa44a2a6ca02ee519e3abdc21612fd22517b8c0f06610fa80ec66a4",
+  "source": "computer-lab.png",
+  "outputs": [
+    "public/images/computer-lab-640.webp",
+    "public/images/computer-lab-1024.webp"
+  ],
+  "width": 1200,
+  "height": 896,
+  "blurDataURL": "data:image/jpeg;base64,/9j/2wBDABQODxIPDRQSEBIXFRQYHjIhHhwcHj0sLiQySUBMS0dARkVQWnNiUFVtVkVGZIhlbXd7gYKBTmCNl4x9lnN+gXz/2wBDARUXFx4aHjshITt8U0ZTfHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHz/wAARCAASABgDASIAAhEBAxEB/8QAGQABAAMBAQAAAAAAAAAAAAAAAAMFBgEE/8QAJxAAAgECBAUFAQAAAAAAAAAAAQIDABEEBRIhEzEyUYEGIkFhobH/xAAWAQEBAQAAAAAAAAAAAAAAAAABAgD/xAAZEQEBAQADAAAAAAAAAAAAAAAAARECMkH/2gAMAwEAAhEDEQA/AJknwwyxBHiF4zKB1b9jU8pgOWOS6cRo2sC259va9ZM4mCEBokaXWCLPtpPivXwrxQyo7BTZpLcvgEA+KjMVtrRZSqHDRoBGxSMahYEi9rX/AGlVmDge8qxuBbZARu4vsWH1SlKkywA8wOqrXImZYceikhQrEAHYHTSlNaOenzfEyk89A/tKUp9HHrH/2Q==",
+  "warnings": [
+    "source < 1280 px wide: regenerate at higher resolution"
+  ],
+  "agent": "lane-b",
+  "at": "2026-12-03T19:15:12.933Z"
+}

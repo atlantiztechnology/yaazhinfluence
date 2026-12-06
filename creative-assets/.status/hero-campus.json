@@ -1,0 +1,18 @@
+{
+  "id": "hero-campus",
+  "type": "image",
+  "status": "generated",
+  "sha256": "60b52401e3b5bbb73f35266037b1cda91c776a62f5cc9d82f3d1ec916397d91f",
+  "source": "hero-campus.png",
+  "outputs": [
+    "public/images/hero-campus-640.webp",
+    "public/images/hero-campus-1024.webp",
+    "public/images/hero-campus-1280.webp"
+  ],
+  "width": 1376,
+  "height": 768,
+  "blurDataURL": "data:image/jpeg;base64,/9j/2wBDABQODxIPDRQSEBIXFRQYHjIhHhwcHj0sLiQySUBMS0dARkVQWnNiUFVtVkVGZIhlbXd7gYKBTmCNl4x9lnN+gXz/2wBDARUXFx4aHjshITt8U0ZTfHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHz/wAARCAANABgDASIAAhEBAxEB/8QAGAAAAgMAAAAAAAAAAAAAAAAAAAMEBQb/xAAgEAACAgMAAQUAAAAAAAAAAAABAgMRAAQhBRIxQWGh/8QAFgEBAQEAAAAAAAAAAAAAAAAAAwEC/8QAFxEBAAMAAAAAAAAAAAAAAAAAAAERIf/aAAwDAQACEQMRAD8AjeO292HsKSqDygCc0Ox5dodVS6lJCtksD+YnXNVWO3UWXXQOqt7jowL0sRinbycsgb0XIW503Q+sMdOi0rKAtdIHz3DNUj//2Q==",
+  "warnings": [],
+  "agent": "lane-a",
+  "at": "2026-12-03T19:03:25.900Z"
+}

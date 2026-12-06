@@ -1,0 +1,19 @@
+{
+  "id": "career-guidance",
+  "type": "image",
+  "status": "generated",
+  "sha256": "1e3c5443416c1b8d794bb7d2e6e61b2e6de35721503d566ef7f7b4e6600f3376",
+  "source": "career-guidance.png",
+  "outputs": [
+    "public/images/career-guidance-640.webp",
+    "public/images/career-guidance-1024.webp"
+  ],
+  "width": 1200,
+  "height": 896,
+  "blurDataURL": "data:image/jpeg;base64,/9j/2wBDABQODxIPDRQSEBIXFRQYHjIhHhwcHj0sLiQySUBMS0dARkVQWnNiUFVtVkVGZIhlbXd7gYKBTmCNl4x9lnN+gXz/2wBDARUXFx4aHjshITt8U0ZTfHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHz/wAARCAASABgDASIAAhEBAxEB/8QAGAABAAMBAAAAAAAAAAAAAAAAAAIFBgT/xAAmEAACAQMEAQMFAAAAAAAAAAABAgMABBEFEiExQRNhoRQyQnGR/8QAFwEBAAMAAAAAAAAAAAAAAAAAAQACA//EABkRAQADAQEAAAAAAAAAAAAAAAABAhExIf/aAAwDAQACEQMRAD8AununKSAZIbv+CoqgljkLBdwH4/o1mYJ5ri4S5knO05xGWICnwffv4q4MFxYwyTM01yHKkpEORge/issnfSrLXR5r2ximlv5sOudgHA+aVw/XehB6aXFxCokDBGQHaR15pV0xDQXcazbYZvux345rb3BOw80pRJhn9WjR7R2dFYjokZxSlKKcNuv/2Q==",
+  "warnings": [
+    "source < 1280 px wide: regenerate at higher resolution"
+  ],
+  "agent": "lane-b",
+  "at": "2026-12-03T19:15:08.444Z"
+}

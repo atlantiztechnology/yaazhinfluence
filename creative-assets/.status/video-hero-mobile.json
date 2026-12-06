@@ -1,0 +1,15 @@
+{
+  "id": "video-hero-mobile",
+  "type": "video",
+  "status": "generated",
+  "sha256": "6fbb38e79e8ff2d02e7b8cc82adc3552fb58500ceebb4411eb46d6e0e3fe7066",
+  "source": "video-hero-mobile.mp4",
+  "outputs": [
+    "public/videos/hero-mobile.mp4"
+  ],
+  "warnings": [
+    "ffmpeg not on PATH: copied source MP4 directly without WebM/poster transcode"
+  ],
+  "agent": "lane-a",
+  "at": "2026-12-03T19:02:28.070Z"
+}

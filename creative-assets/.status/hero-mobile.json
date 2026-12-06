@@ -1,0 +1,18 @@
+{
+  "id": "hero-mobile",
+  "type": "image",
+  "status": "generated",
+  "sha256": "308c081319d408c8476f684f900465ad99c1c1f8ea906946b8fe396c7f6a96f6",
+  "source": "hero-mobile.png",
+  "outputs": [
+    "public/images/hero-mobile-640.webp"
+  ],
+  "width": 768,
+  "height": 1376,
+  "blurDataURL": "data:image/jpeg;base64,/9j/2wBDABQODxIPDRQSEBIXFRQYHjIhHhwcHj0sLiQySUBMS0dARkVQWnNiUFVtVkVGZIhlbXd7gYKBTmCNl4x9lnN+gXz/2wBDARUXFx4aHjshITt8U0ZTfHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHz/wAARCAArABgDASIAAhEBAxEB/8QAGAAAAwEBAAAAAAAAAAAAAAAAAAMEBQL/xAAnEAACAQQCAAYCAwAAAAAAAAABAgMABBEhEjEFE0FRUmEGwYGx0f/EABcBAAMBAAAAAAAAAAAAAAAAAAECAwT/xAAaEQADAQEBAQAAAAAAAAAAAAAAAQIRITFB/9oADAMBAAIRAxEAPwCpQioWYgDsk+grrk2OYtZGj+R7P3ip7VxKzOV5KrZ4feAB+60eXnsZOR4lgcDZOKzFW8eCMIyc0OVPY9qKXLKouJSvrsj3xRQ0ZdEGFUs2kDhCW2T1gUiS5Z4kuYyY3VlCKOt+mu6dcJNJ4TMU1GULE/Id4rMjRmhhumJijS5Uud4AA7/VPE/SdemgknmzM5ILFiDjYB4nIoqKziuRE1wEZonckMo0QMjP1RS0sY8PhvsITaSQST20YZSuEGSP5qApDB+PzxJMXLrywBonI/ykR6SqoQDBggYz1irJk2MspEj8Jt4zEWITYJ1k76orV8iKKCJ0ReR7JGf7ooNhR//Z",
+  "warnings": [
+    "source < 1280 px wide: regenerate at higher resolution"
+  ],
+  "agent": "lane-a",
+  "at": "2026-12-03T19:03:26.716Z"
+}

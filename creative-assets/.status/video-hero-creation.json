@@ -1,0 +1,15 @@
+{
+  "id": "video-hero-creation",
+  "type": "video",
+  "status": "generated",
+  "sha256": "f63394321061f85f17304b0e8517f887d39dc4e6979ba7c34267c61ee0407ef7",
+  "source": "video-hero-creation.mp4",
+  "outputs": [
+    "public/videos/hero-creation.mp4"
+  ],
+  "warnings": [
+    "ffmpeg not on PATH: copied source MP4 directly without WebM/poster transcode"
+  ],
+  "agent": "lane-b",
+  "at": "2026-12-03T19:15:03.547Z"
+}

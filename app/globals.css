@@ -1,0 +1,229 @@
+@import "tailwindcss";
+
+:root {
+  --canvas: #070B14;
+  --surface: #0D1322;
+  --elevated: #121A2F;
+  --obsidian: #050811;
+  --ink: #F4F7FF;
+  --ink-muted: #A9B5D1;
+  --cobalt: #2949FF;
+  --cobalt-hover: #1D3AE6;
+  --cobalt-soft: #17234B;
+  --cobalt-bright: #8CA4FF;
+  --spark: #FF5436;
+  --border-subtle: rgba(255, 255, 255, 0.08);
+  --border-warm: rgba(255, 255, 255, 0.16);
+  --success: #6EE7B7;
+  --success-bg: #09271D;
+  --error: #FCA5A5;
+  --error-bg: #2C0F14;
+
+  /* Compatibility aliases */
+  --bg-ivory: var(--canvas);
+  --bg-surface: var(--surface);
+  --bg-elevated: var(--elevated);
+}
+
+@theme inline {
+  --color-ivory: var(--canvas);
+  --color-canvas: var(--canvas);
+  --color-surface: var(--surface);
+  --color-elevated: var(--elevated);
+  --color-obsidian: var(--obsidian);
+  --color-ink: var(--ink);
+  --color-ink-muted: var(--ink-muted);
+  --color-cobalt: var(--cobalt);
+  --color-cobalt-hover: var(--cobalt-hover);
+  --color-cobalt-soft: var(--cobalt-soft);
+  --color-cobalt-bright: var(--cobalt-bright);
+  --color-spark: var(--spark);
+  --color-border-subtle: var(--border-subtle);
+  --color-border-warm: var(--border-warm);
+  --font-display: var(--font-bricolage), system-ui, sans-serif;
+  --font-body: var(--font-jakarta), system-ui, sans-serif;
+}
+
+html {
+  background-color: var(--canvas);
+  color: var(--ink);
+  color-scheme: dark;
+  scroll-behavior: smooth;
+}
+
+:root[data-theme="light"] {
+  --canvas: #E9EEF8;
+  --surface: #DCE4F3;
+  --elevated: #F5F7FC;
+  --obsidian: #070B14;
+  --ink: #0A0E17;
+  --ink-muted: #434E66;
+  --cobalt: #2440FF;
+  --cobalt-hover: #1931D8;
+  --cobalt-soft: #DCE3FF;
+  --cobalt-bright: #1D3AE6;
+  --spark: #FF5436;
+  --border-subtle: #CFD8EA;
+  --border-warm: #BAC6DF;
+  --success: #146C43;
+  --success-bg: #ECF7F1;
+  --error: #B42318;
+  --error-bg: #FEF3F2;
+}
+
+:root[data-theme="light"] .studio-grid-bg {
+  background-image:
+    radial-gradient(ellipse 75% 55% at 65% -10%, rgba(36, 64, 255, 0.14), transparent 70%),
+    linear-gradient(to right, rgba(10, 14, 23, 0.05) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(10, 14, 23, 0.05) 1px, transparent 1px);
+  background-size: 100% 100%, 48px 48px, 48px 48px;
+}
+
+:root[data-theme="light"] .cobalt-grid-bg,
+:root[data-theme="light"] .bg-obsidian {
+  color: #F4F7FF;
+  --ink: #F4F7FF;
+  --ink-muted: #B6C2DC;
+  --cobalt-bright: #8CA4FF;
+}
+
+@media (pointer: fine) {
+  html {
+    overscroll-behavior: none;
+  }
+}
+
+body {
+  background-color: var(--canvas);
+  color: var(--ink);
+  font-family: var(--font-body);
+  font-feature-settings: "ss01" on, "cv01" on;
+  text-rendering: optimizeLegibility;
+  overflow-x: clip;
+}
+
+h1, h2, h3, h4, .font-display {
+  font-family: var(--font-display);
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+.text-balance {
+  text-wrap: balance;
+}
+
+.studio-grid-bg {
+  background-image:
+    radial-gradient(ellipse 75% 55% at 65% -10%, rgba(41, 73, 255, 0.22), transparent 70%),
+    linear-gradient(to right, rgba(255, 255, 255, 0.045) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(255, 255, 255, 0.045) 1px, transparent 1px);
+  background-size: 100% 100%, 48px 48px, 48px 48px;
+}
+
+.editorial-grid-bg {
+  background-image: radial-gradient(circle, rgba(140, 164, 255, 0.16) 1px, transparent 1px);
+  background-size: 26px 26px;
+}
+
+.cobalt-grid-bg {
+  background-image:
+    radial-gradient(ellipse 65% 50% at 25% 15%, rgba(41, 73, 255, 0.2), transparent 65%),
+    radial-gradient(circle, rgba(244, 247, 255, 0.14) 1px, transparent 1px);
+  background-size: 100% 100%, 24px 24px;
+}
+
+/* Subtle studio grain overlay (ambient layer) */
+.studio-grain {
+  background-image: radial-gradient(rgba(255, 255, 255, 0.045) 1px, transparent 0);
+  background-size: 3px 3px;
+}
+
+@keyframes marquee {
+  0% {
+    transform: translate3d(0, 0, 0);
+  }
+  100% {
+    transform: translate3d(-50%, 0, 0);
+  }
+}
+
+@keyframes border-beam-spin {
+  0% {
+    transform: translate(-50%, -50%) rotate(0deg);
+  }
+  100% {
+    transform: translate(-50%, -50%) rotate(360deg);
+  }
+}
+
+@keyframes pulse-beam {
+  0%, 100% {
+    opacity: 0.45;
+  }
+  50% {
+    opacity: 1;
+  }
+}
+
+@keyframes fade-in-up {
+  from {
+    opacity: 1;
+    transform: translateY(6px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.obsidian-grid-bg {
+  background-image:
+    linear-gradient(to right, rgba(255, 255, 255, 0.05) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(255, 255, 255, 0.05) 1px, transparent 1px);
+  background-size: 48px 48px;
+}
+
+/* Accessible skip link & focus ring */
+.skip-link {
+  position: absolute;
+  left: -9999px;
+  top: 0;
+  z-index: 100;
+  background: var(--cobalt);
+  color: #FFFFFF;
+  padding: 0.75rem 1.25rem;
+  font-weight: 600;
+  border-radius: 0 0 0.75rem 0;
+}
+
+.skip-link:focus {
+  left: 1rem;
+  top: 0.75rem;
+  outline: 2px solid var(--cobalt-bright);
+  outline-offset: 2px;
+}
+
+*:focus-visible {
+  outline: 2px solid var(--cobalt-bright);
+  outline-offset: 3px;
+}
+
+.transition-editorial {
+  transition-property: color, background-color, border-color, transform, opacity, box-shadow;
+  transition-duration: 220ms;
+  transition-timing-function: cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}

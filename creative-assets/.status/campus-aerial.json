@@ -1,0 +1,18 @@
+{
+  "id": "campus-aerial",
+  "type": "image",
+  "status": "generated",
+  "sha256": "76970bd462078078db7cd6d8eeed2d7fba0b87d7ddaef0c33f19e9166179ff75",
+  "source": "campus-aerial.png",
+  "outputs": [
+    "public/images/campus-aerial-640.webp",
+    "public/images/campus-aerial-1024.webp",
+    "public/images/campus-aerial-1280.webp"
+  ],
+  "width": 1376,
+  "height": 768,
+  "blurDataURL": "data:image/jpeg;base64,/9j/2wBDABQODxIPDRQSEBIXFRQYHjIhHhwcHj0sLiQySUBMS0dARkVQWnNiUFVtVkVGZIhlbXd7gYKBTmCNl4x9lnN+gXz/2wBDARUXFx4aHjshITt8U0ZTfHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHz/wAARCAANABgDASIAAhEBAxEB/8QAFwAAAwEAAAAAAAAAAAAAAAAAAAMFBP/EACMQAAIBAwQBBQAAAAAAAAAAAAECAwAEERITMWEhBRUiUYH/xAAXAQADAQAAAAAAAAAAAAAAAAABAgME/8QAGBEBAQADAAAAAAAAAAAAAAAAEQABAjH/2gAMAwEAAhEDEQA/AG3l3LEkbpcbQyc6uj9c0e5XQQLBIJXxksGBz+VJt31TaW+Wrkk+a3tbR2sqCNQZHyNw8jus+rmdZp9Uv9wJJKEUEZPBPXiipMuu2jdg5Zi2SSOaKoQTt//Z",
+  "warnings": [],
+  "agent": "lane-b",
+  "at": "2026-12-03T19:15:01.878Z"
+}

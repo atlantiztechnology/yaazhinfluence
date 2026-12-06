@@ -1,0 +1,15 @@
+{
+  "id": "video-admissions-story",
+  "type": "video",
+  "status": "generated",
+  "sha256": "627e0746f30787ef38228d854632353f03a5d39a947283406f65ce726750510f",
+  "source": "video-admissions-story.mp4",
+  "outputs": [
+    "public/videos/admissions-story.mp4"
+  ],
+  "warnings": [
+    "ffmpeg not on PATH: copied source MP4 directly without WebM/poster transcode"
+  ],
+  "agent": "lane-c",
+  "at": "2026-12-04T01:02:45.196Z"
+}

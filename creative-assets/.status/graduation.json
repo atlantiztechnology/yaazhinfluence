@@ -1,0 +1,18 @@
+{
+  "id": "graduation",
+  "type": "image",
+  "status": "generated",
+  "sha256": "61248a248b428229f4a1bbc7328b1bfcfb6c6e39fc2de9c9d64f00263ff87097",
+  "source": "graduation.png",
+  "outputs": [
+    "public/images/graduation-640.webp",
+    "public/images/graduation-1024.webp",
+    "public/images/graduation-1280.webp"
+  ],
+  "width": 1376,
+  "height": 768,
+  "blurDataURL": "data:image/jpeg;base64,/9j/2wBDABQODxIPDRQSEBIXFRQYHjIhHhwcHj0sLiQySUBMS0dARkVQWnNiUFVtVkVGZIhlbXd7gYKBTmCNl4x9lnN+gXz/2wBDARUXFx4aHjshITt8U0ZTfHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHz/wAARCAANABgDASIAAhEBAxEB/8QAFgABAQEAAAAAAAAAAAAAAAAAAwUA/8QAJRAAAgEEAAUFAQAAAAAAAAAAAQIDAAQREgUTIUFRFCIxMqGx/8QAFgEBAQEAAAAAAAAAAAAAAAAAAQID/8QAFxEBAQEBAAAAAAAAAAAAAAAAAAExcf/aAAwDAQACEQMRAD8AnzJAkPL5KgIFG4BB8E09uYrMFHhY+4bA5OvjNU+K8NR7J7mNzG8eHPQEEg/lQ+JXTwoH+zCZj16D4GaykXSksdnwwByCnetQWWvoL+6cF5FdVXY9j/a1ODj/2Q==",
+  "warnings": [],
+  "agent": "lane-b",
+  "at": "2026-12-03T19:15:11.849Z"
+}

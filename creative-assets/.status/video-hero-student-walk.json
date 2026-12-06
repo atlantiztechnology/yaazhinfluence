@@ -1,0 +1,15 @@
+{
+  "id": "video-hero-student-walk",
+  "type": "video",
+  "status": "generated",
+  "sha256": "95e96cdc871c6dc6fa57a6d8b35e9f98a4ebb239f91f63b36339c6267646d596",
+  "source": "video-hero-student-walk.mp4",
+  "outputs": [
+    "public/videos/hero-student-walk.mp4"
+  ],
+  "warnings": [
+    "ffmpeg not on PATH: copied source MP4 directly without WebM/poster transcode"
+  ],
+  "agent": "lane-a",
+  "at": "2026-12-03T19:02:27.700Z"
+}

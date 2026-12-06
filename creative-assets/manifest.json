@@ -1,0 +1,598 @@
+{
+  "project": "Yaazh Influence — Education Marketing",
+  "source": "Google Flow (https://labs.google/fx/tools/flow)",
+  "updatedAt": "2026-12-03",
+  "images": [
+    {
+      "id": "hero-campus",
+      "output": "public/images/hero-campus.webp",
+      "placement": "Home hero poster & desktop backdrop",
+      "aspect": "16:9",
+      "priority": 1,
+      "status": "generated",
+      "type": "image",
+      "files": [
+        "public/images/hero-campus-640.webp",
+        "public/images/hero-campus-1024.webp",
+        "public/images/hero-campus-1280.webp"
+      ],
+      "width": 1376,
+      "height": 768,
+      "blurDataURL": "data:image/jpeg;base64,/9j/2wBDABQODxIPDRQSEBIXFRQYHjIhHhwcHj0sLiQySUBMS0dARkVQWnNiUFVtVkVGZIhlbXd7gYKBTmCNl4x9lnN+gXz/2wBDARUXFx4aHjshITt8U0ZTfHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHz/wAARCAANABgDASIAAhEBAxEB/8QAGAAAAgMAAAAAAAAAAAAAAAAAAAMEBQb/xAAgEAACAgMAAQUAAAAAAAAAAAABAgMRAAQhBRIxQWGh/8QAFgEBAQEAAAAAAAAAAAAAAAAAAwEC/8QAFxEBAAMAAAAAAAAAAAAAAAAAAAERIf/aAAwDAQACEQMRAD8AjeO292HsKSqDygCc0Ox5dodVS6lJCtksD+YnXNVWO3UWXXQOqt7jowL0sRinbycsgb0XIW503Q+sMdOi0rKAtdIHz3DNUj//2Q==",
+      "warnings": []
+    },
+    {
+      "id": "hero-mobile",
+      "output": "public/images/hero-mobile.webp",
+      "placement": "Home hero mobile poster",
+      "aspect": "9:16",
+      "priority": 1,
+      "status": "generated",
+      "type": "image",
+      "files": [
+        "public/images/hero-mobile-640.webp"
+      ],
+      "width": 768,
+      "height": 1376,
+      "blurDataURL": "data:image/jpeg;base64,/9j/2wBDABQODxIPDRQSEBIXFRQYHjIhHhwcHj0sLiQySUBMS0dARkVQWnNiUFVtVkVGZIhlbXd7gYKBTmCNl4x9lnN+gXz/2wBDARUXFx4aHjshITt8U0ZTfHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHz/wAARCAArABgDASIAAhEBAxEB/8QAGAAAAwEBAAAAAAAAAAAAAAAAAAMEBQL/xAAnEAACAQQCAAYCAwAAAAAAAAABAgMABBEhEjEFE0FRUmEGwYGx0f/EABcBAAMBAAAAAAAAAAAAAAAAAAECAwT/xAAaEQADAQEBAQAAAAAAAAAAAAAAAQIRITFB/9oADAMBAAIRAxEAPwCpQioWYgDsk+grrk2OYtZGj+R7P3ip7VxKzOV5KrZ4feAB+60eXnsZOR4lgcDZOKzFW8eCMIyc0OVPY9qKXLKouJSvrsj3xRQ0ZdEGFUs2kDhCW2T1gUiS5Z4kuYyY3VlCKOt+mu6dcJNJ4TMU1GULE/Id4rMjRmhhumJijS5Uud4AA7/VPE/SdemgknmzM5ILFiDjYB4nIoqKziuRE1wEZonckMo0QMjP1RS0sY8PhvsITaSQST20YZSuEGSP5qApDB+PzxJMXLrywBonI/ykR6SqoQDBggYz1irJk2MspEj8Jt4zEWITYJ1k76orV8iKKCJ0ReR7JGf7ooNhR//Z",
+      "warnings": [
+        "source < 1280 px wide: regenerate at higher resolution"
+      ]
+    },
+    {
+      "id": "campus-aerial",
+      "output": "public/images/campus-aerial.webp",
+      "placement": "Campus showcase / Home",
+      "aspect": "16:9",
+      "priority": 2,
+      "status": "generated",
+      "type": "image",
+      "files": [
+        "public/images/campus-aerial-640.webp",
+        "public/images/campus-aerial-1024.webp",
+        "public/images/campus-aerial-1280.webp"
+      ],
+      "width": 1376,
+      "height": 768,
+      "blurDataURL": "data:image/jpeg;base64,/9j/2wBDABQODxIPDRQSEBIXFRQYHjIhHhwcHj0sLiQySUBMS0dARkVQWnNiUFVtVkVGZIhlbXd7gYKBTmCNl4x9lnN+gXz/2wBDARUXFx4aHjshITt8U0ZTfHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHz/wAARCAANABgDASIAAhEBAxEB/8QAFwAAAwEAAAAAAAAAAAAAAAAAAAMFBP/EACMQAAIBAwQBBQAAAAAAAAAAAAECAwAEERITMWEhBRUiUYH/xAAXAQADAQAAAAAAAAAAAAAAAAABAgME/8QAGBEBAQADAAAAAAAAAAAAAAAAEQABAjH/2gAMAwEAAhEDEQA/AG3l3LEkbpcbQyc6uj9c0e5XQQLBIJXxksGBz+VJt31TaW+Wrkk+a3tbR2sqCNQZHyNw8jus+rmdZp9Uv9wJJKEUEZPBPXiipMuu2jdg5Zi2SSOaKoQTt//Z",
+      "warnings": []
+    },
+    {
+      "id": "student-life",
+      "output": "public/images/student-life.webp",
+      "placement": "Student engagement / Services",
+      "aspect": "4:3",
+      "priority": 2,
+      "status": "generated",
+      "type": "image",
+      "files": [
+        "public/images/student-life-640.webp",
+        "public/images/student-life-1024.webp"
+      ],
+      "width": 1200,
+      "height": 896,
+      "blurDataURL": "data:image/jpeg;base64,/9j/2wBDABQODxIPDRQSEBIXFRQYHjIhHhwcHj0sLiQySUBMS0dARkVQWnNiUFVtVkVGZIhlbXd7gYKBTmCNl4x9lnN+gXz/2wBDARUXFx4aHjshITt8U0ZTfHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHz/wAARCAASABgDASIAAhEBAxEB/8QAGAABAQEBAQAAAAAAAAAAAAAAAAMFAgT/xAAlEAABBAECBQUAAAAAAAAAAAABAAIDEQQSIQUTIjFRFEFhYsH/xAAXAQADAQAAAAAAAAAAAAAAAAABAgMA/8QAGREAAwADAAAAAAAAAAAAAAAAAAECETFB/9oADAMBAAIRAxEAPwDy4OT6eHqOktBNO2Wlj8cllikLHEcui5wNhZ+Hk43EXSwGJkAAtlkAh3mzXbwq4WA+FuXHE/SNNOc42HXe9jY1+pGhkzvI5uQHUQQ7eyQe6LOfPI/iMkmKGSCUtbpZdfCKNRWeBVJkZ2M5ecdLbDSbr7BRlcWwY2kkWBdHvsiKzATb0Txaenf2REQrZoP/2Q==",
+      "warnings": [
+        "source < 1280 px wide: regenerate at higher resolution"
+      ]
+    },
+    {
+      "id": "classroom",
+      "output": "public/images/classroom.webp",
+      "placement": "Program launches / Services",
+      "aspect": "4:3",
+      "priority": 2,
+      "status": "generated",
+      "type": "image",
+      "files": [
+        "public/images/classroom-640.webp",
+        "public/images/classroom-1024.webp"
+      ],
+      "width": 1200,
+      "height": 896,
+      "blurDataURL": "data:image/jpeg;base64,/9j/2wBDABQODxIPDRQSEBIXFRQYHjIhHhwcHj0sLiQySUBMS0dARkVQWnNiUFVtVkVGZIhlbXd7gYKBTmCNl4x9lnN+gXz/2wBDARUXFx4aHjshITt8U0ZTfHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHz/wAARCAASABgDASIAAhEBAxEB/8QAGAABAAMBAAAAAAAAAAAAAAAAAAMFBgT/xAAkEAACAQQBBAIDAAAAAAAAAAABAgMABBEhEgUTIkFRYSMxcf/EABYBAQEBAAAAAAAAAAAAAAAAAAIBA//EABkRAQEAAwEAAAAAAAAAAAAAAAABAxExMv/aAAwDAQACEQMRAD8AsYbhO0iCQ8SpAHL+H3TuRmNh3gQnLejisvFcESW0Nocs55Evph9b181LLI9tEisjCYsFJk/QGfj1WVhrTqHUOJ42zAqFGSRjeM0rjmjuUhY2ymdm8ycKVU4GvvNKU0l3GccnuNv1W3tfy9IjaTzOBtt0pUyeVx9V7DgCE8RzbQ1SlKJV/9k=",
+      "warnings": [
+        "source < 1280 px wide: regenerate at higher resolution"
+      ]
+    },
+    {
+      "id": "engineering-lab",
+      "output": "public/images/engineering-lab.webp",
+      "placement": "Program launches / Services",
+      "aspect": "4:3",
+      "priority": 3,
+      "status": "generated",
+      "type": "image",
+      "files": [
+        "public/images/engineering-lab-640.webp",
+        "public/images/engineering-lab-1024.webp"
+      ],
+      "width": 1200,
+      "height": 896,
+      "blurDataURL": "data:image/jpeg;base64,/9j/2wBDABQODxIPDRQSEBIXFRQYHjIhHhwcHj0sLiQySUBMS0dARkVQWnNiUFVtVkVGZIhlbXd7gYKBTmCNl4x9lnN+gXz/2wBDARUXFx4aHjshITt8U0ZTfHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHz/wAARCAASABgDASIAAhEBAxEB/8QAGAABAQEBAQAAAAAAAAAAAAAAAAUDBgT/xAAmEAACAgIBAwQCAwAAAAAAAAABAgMRAAQxBSFBEhMiURUjYYGy/8QAFgEBAQEAAAAAAAAAAAAAAAAAAQAC/8QAGBEBAQEBAQAAAAAAAAAAAAAAAAExESH/2gAMAwEAAhEDEQA/AK+xsLHqSOxtVUNxV5h+R15unszGljQEnsefA/nOZvdnWIxxyekNVnixxz4756NVH6dI7yQIQfjZWwBfknzmeF0iFNuJJoJB7RsUADZB+8ZCO62lPCNRV/czs612ogdv6N4y8SvMS3Sg7G39sN6jzf3mGkok6ZIXAY05+QvGMLpmIvHUYR4pv8DGMZUR/9k=",
+      "warnings": [
+        "source < 1280 px wide: regenerate at higher resolution"
+      ]
+    },
+    {
+      "id": "computer-lab",
+      "output": "public/images/computer-lab.webp",
+      "placement": "Program launches / Services",
+      "aspect": "4:3",
+      "priority": 3,
+      "status": "generated",
+      "type": "image",
+      "files": [
+        "public/images/computer-lab-640.webp",
+        "public/images/computer-lab-1024.webp"
+      ],
+      "width": 1200,
+      "height": 896,
+      "blurDataURL": "data:image/jpeg;base64,/9j/2wBDABQODxIPDRQSEBIXFRQYHjIhHhwcHj0sLiQySUBMS0dARkVQWnNiUFVtVkVGZIhlbXd7gYKBTmCNl4x9lnN+gXz/2wBDARUXFx4aHjshITt8U0ZTfHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHz/wAARCAASABgDASIAAhEBAxEB/8QAGQABAAMBAQAAAAAAAAAAAAAAAAMFBgEE/8QAJxAAAgECBAUFAQAAAAAAAAAAAQIDABEEBRIhEzEyUYEGIkFhobH/xAAWAQEBAQAAAAAAAAAAAAAAAAABAgD/xAAZEQEBAQADAAAAAAAAAAAAAAAAARECMkH/2gAMAwEAAhEDEQA/AJknwwyxBHiF4zKB1b9jU8pgOWOS6cRo2sC259va9ZM4mCEBokaXWCLPtpPivXwrxQyo7BTZpLcvgEA+KjMVtrRZSqHDRoBGxSMahYEi9rX/AGlVmDge8qxuBbZARu4vsWH1SlKkywA8wOqrXImZYceikhQrEAHYHTSlNaOenzfEyk89A/tKUp9HHrH/2Q==",
+      "warnings": [
+        "source < 1280 px wide: regenerate at higher resolution"
+      ]
+    },
+    {
+      "id": "library",
+      "output": "public/images/library.webp",
+      "placement": "Campus storytelling",
+      "aspect": "4:3",
+      "priority": 3,
+      "status": "generated",
+      "type": "image",
+      "files": [
+        "public/images/library-640.webp",
+        "public/images/library-1024.webp"
+      ],
+      "width": 1200,
+      "height": 896,
+      "blurDataURL": "data:image/jpeg;base64,/9j/2wBDABQODxIPDRQSEBIXFRQYHjIhHhwcHj0sLiQySUBMS0dARkVQWnNiUFVtVkVGZIhlbXd7gYKBTmCNl4x9lnN+gXz/2wBDARUXFx4aHjshITt8U0ZTfHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHz/wAARCAASABgDASIAAhEBAxEB/8QAGQABAAMBAQAAAAAAAAAAAAAAAAIEBQYD/8QAJRAAAgICAgAFBQAAAAAAAAAAAQIAAwQREiEFExQxcSJCkaHR/8QAFgEBAQEAAAAAAAAAAAAAAAAAAQID/8QAFREBAQAAAAAAAAAAAAAAAAAAAQD/2gAMAwEAAhEDEQA/AM6ithj28tisOoYa3y666nrfYvp1Su9zzCgrsjiNiUGyXCmkWDja4J5DX7lrH01hru0yrX9Cq+zy/kzSsbpvE6608BtAUkisfETmM7PzPKFeRlWhGJVkIA/I+YiFK2XeB5nt9pkLCRd0SOh7REYKN7M42xLHrsncRESG/9k=",
+      "warnings": [
+        "source < 1280 px wide: regenerate at higher resolution"
+      ]
+    },
+    {
+      "id": "graduation",
+      "output": "public/images/graduation.webp",
+      "placement": "Admissions & outcomes storytelling",
+      "aspect": "16:9",
+      "priority": 3,
+      "status": "generated",
+      "type": "image",
+      "files": [
+        "public/images/graduation-640.webp",
+        "public/images/graduation-1024.webp",
+        "public/images/graduation-1280.webp"
+      ],
+      "width": 1376,
+      "height": 768,
+      "blurDataURL": "data:image/jpeg;base64,/9j/2wBDABQODxIPDRQSEBIXFRQYHjIhHhwcHj0sLiQySUBMS0dARkVQWnNiUFVtVkVGZIhlbXd7gYKBTmCNl4x9lnN+gXz/2wBDARUXFx4aHjshITt8U0ZTfHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHz/wAARCAANABgDASIAAhEBAxEB/8QAFgABAQEAAAAAAAAAAAAAAAAAAwUA/8QAJRAAAgEEAAUFAQAAAAAAAAAAAQIDAAQREgUTIUFRFCIxMqGx/8QAFgEBAQEAAAAAAAAAAAAAAAAAAQID/8QAFxEBAQEBAAAAAAAAAAAAAAAAAAExcf/aAAwDAQACEQMRAD8AnzJAkPL5KgIFG4BB8E09uYrMFHhY+4bA5OvjNU+K8NR7J7mNzG8eHPQEEg/lQ+JXTwoH+zCZj16D4GaykXSksdnwwByCnetQWWvoL+6cF5FdVXY9j/a1ODj/2Q==",
+      "warnings": []
+    },
+    {
+      "id": "campus-filming",
+      "output": "public/images/campus-filming.webp",
+      "placement": "Services — Production",
+      "aspect": "4:3",
+      "priority": 2,
+      "status": "generated",
+      "type": "image",
+      "files": [
+        "public/images/campus-filming-640.webp",
+        "public/images/campus-filming-1024.webp"
+      ],
+      "width": 1200,
+      "height": 896,
+      "blurDataURL": "data:image/jpeg;base64,/9j/2wBDABQODxIPDRQSEBIXFRQYHjIhHhwcHj0sLiQySUBMS0dARkVQWnNiUFVtVkVGZIhlbXd7gYKBTmCNl4x9lnN+gXz/2wBDARUXFx4aHjshITt8U0ZTfHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHz/wAARCAASABgDASIAAhEBAxEB/8QAGgABAAIDAQAAAAAAAAAAAAAAAAQGAQIDBf/EACUQAAIBAwQBBAMAAAAAAAAAAAECAwAEEQUSITEiExVBYVFikf/EABcBAAMBAAAAAAAAAAAAAAAAAAACAwH/xAAYEQADAQEAAAAAAAAAAAAAAAAAAQIRMf/aAAwDAQACEQMRAD8A4PcTXNx4SRlYmbeioCCM8Z+scV6Huc8ipshaFG3KwLbhkVXtNmtl7dkcqfUyODz3n4qXo0piLTQxNJtB3OTkAZ+6k0M6N9QLyBXUOyg44HifzzSpZjuLm1kSON1ilIKbukT5P9pQo0HhXtOAMdzkA4Q1PkRVtJNqgeJ6H7GlKa+mSZ0iR2nUM7EAMBk9DHVKUqs8FZ//2Q==",
+      "warnings": [
+        "source < 1280 px wide: regenerate at higher resolution"
+      ]
+    },
+    {
+      "id": "student-interview",
+      "output": "public/images/student-interview.webp",
+      "placement": "Services — Storytelling",
+      "aspect": "4:3",
+      "priority": 3,
+      "status": "generated",
+      "type": "image",
+      "files": [
+        "public/images/student-interview-640.webp",
+        "public/images/student-interview-1024.webp"
+      ],
+      "width": 1200,
+      "height": 896,
+      "blurDataURL": "data:image/jpeg;base64,/9j/2wBDABQODxIPDRQSEBIXFRQYHjIhHhwcHj0sLiQySUBMS0dARkVQWnNiUFVtVkVGZIhlbXd7gYKBTmCNl4x9lnN+gXz/2wBDARUXFx4aHjshITt8U0ZTfHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHz/wAARCAASABgDASIAAhEBAxEB/8QAFwABAQEBAAAAAAAAAAAAAAAAAAUEA//EACcQAAEDAwQBAwUAAAAAAAAAAAEAAgMEESEFEhNBIgYUUSMyYXLx/8QAFgEBAQEAAAAAAAAAAAAAAAAAAQID/8QAGREBAQADAQAAAAAAAAAAAAAAAAECEUEh/9oADAMBAAIRAxEAPwCU6qLZd9H4vd97bZVfS4oppvryGSoA3kZO0WOLrhotA2bZK6Szg0C9+v5hZKCd3NU8ZLJudrW5sC3IsfjpZ3FcyWKvUqajlsN5fPMdrh1gDKKbXQyVglEu5ssF3t8ck/FvyiJNwX1W9PgcLMdFS9G8tWrS7J92zJ/ZyItOp41UYDNUqmtAaBIAAOhuCIiIa//Z",
+      "warnings": [
+        "source < 1280 px wide: regenerate at higher resolution"
+      ]
+    },
+    {
+      "id": "admissions-counselling",
+      "output": "public/images/admissions-counselling.webp",
+      "placement": "Services — Admissions Awareness",
+      "aspect": "4:3",
+      "priority": 2,
+      "status": "generated",
+      "type": "image",
+      "files": [
+        "public/images/admissions-counselling-640.webp",
+        "public/images/admissions-counselling-1024.webp"
+      ],
+      "width": 1200,
+      "height": 896,
+      "blurDataURL": "data:image/jpeg;base64,/9j/2wBDABQODxIPDRQSEBIXFRQYHjIhHhwcHj0sLiQySUBMS0dARkVQWnNiUFVtVkVGZIhlbXd7gYKBTmCNl4x9lnN+gXz/2wBDARUXFx4aHjshITt8U0ZTfHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHz/wAARCAASABgDASIAAhEBAxEB/8QAFwABAQEBAAAAAAAAAAAAAAAAAAUGA//EACUQAAIBBAAFBQEAAAAAAAAAAAECAwAEESEFEhMxcRQVMkFhkf/EABYBAQEBAAAAAAAAAAAAAAAAAAIAAf/EABcRAQEBAQAAAAAAAAAAAAAAAAABESH/2gAMAwEAAhEDEQA/AJjTRwcXE6IUiJbkwvfOtVsBP0rfnJwAobf0AN1gZHma5ht3BUJtEz8c7rU28B9rmLZMrqSwVu+vNG6ooterdqRBIjMFDEo2xntSs8GjtreaNAVJBZyNHGcgfnilZlqvE3iIHp4zjeRv+1OpSonSB26VwOY4C6GaUpSg1//Z",
+      "warnings": [
+        "source < 1280 px wide: regenerate at higher resolution"
+      ]
+    },
+    {
+      "id": "creative-team",
+      "output": "public/images/creative-team.webp",
+      "placement": "About page",
+      "aspect": "4:3",
+      "priority": 2,
+      "status": "generated",
+      "type": "image",
+      "files": [
+        "public/images/creative-team-640.webp",
+        "public/images/creative-team-1024.webp"
+      ],
+      "width": 1200,
+      "height": 896,
+      "blurDataURL": "data:image/jpeg;base64,/9j/2wBDABQODxIPDRQSEBIXFRQYHjIhHhwcHj0sLiQySUBMS0dARkVQWnNiUFVtVkVGZIhlbXd7gYKBTmCNl4x9lnN+gXz/2wBDARUXFx4aHjshITt8U0ZTfHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHz/wAARCAASABgDASIAAhEBAxEB/8QAFwABAQEBAAAAAAAAAAAAAAAAAAUDBP/EACYQAAEEAgECBgMAAAAAAAAAAAEAAgMRBCEFEkEGExQxYZEiUXH/xAAXAQEBAQEAAAAAAAAAAAAAAAAAAQID/8QAFhEBAQEAAAAAAAAAAAAAAAAAAAER/9oADAMBAAIRAxEAPwDrOVBDIPOniaXSDpp137KdNl4mTKzImke2NottHZNrDH4knkC+aQvB7NGiK7nttd7OOx2UHRNAOg2wTa54rebkIKkaDuBrXOvQr43/AD7RQsvGgx8jJfMJWGjWwCb70frSLWGrZc5rW9LiND2KYr3HkWAuJ/EjZ+URKIviUn11XppIA/SIisSv/9k=",
+      "warnings": [
+        "source < 1280 px wide: regenerate at higher resolution"
+      ]
+    },
+    {
+      "id": "campaign-planning",
+      "output": "public/images/campaign-planning.webp",
+      "placement": "About / Workflow",
+      "aspect": "4:3",
+      "priority": 2,
+      "status": "generated",
+      "type": "image",
+      "files": [
+        "public/images/campaign-planning-640.webp",
+        "public/images/campaign-planning-1024.webp"
+      ],
+      "width": 1200,
+      "height": 896,
+      "blurDataURL": "data:image/jpeg;base64,/9j/2wBDABQODxIPDRQSEBIXFRQYHjIhHhwcHj0sLiQySUBMS0dARkVQWnNiUFVtVkVGZIhlbXd7gYKBTmCNl4x9lnN+gXz/2wBDARUXFx4aHjshITt8U0ZTfHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHz/wAARCAASABgDASIAAhEBAxEB/8QAGQABAAIDAAAAAAAAAAAAAAAAAAIDAQQG/8QAKBAAAQQBAwMCBwAAAAAAAAAAAQACAxEEBRIhEzFBIiMyQmFxcqHR/8QAFgEBAQEAAAAAAAAAAAAAAAAAAgMA/8QAGhEBAQADAQEAAAAAAAAAAAAAAQACMUERUf/aAAwDAQACEQMRAD8A3pNS2lsLGdNzQN1j4fsg6eTI3Ilyy5rPVVACx2VUOmsne2eaeRzx8zTV+UmyhHJNDtvpH09q5HfspJ1mPyhp8GdkZMmVIS1hf7dGiBf7FePqihBrE0Z2v2xNk4jc8cB38Rbwsqcua60oNCR9fkVXNkTACppBz4cURE3PliZ7jkTMLiWtsgXwERFfDVLPd//Z",
+      "warnings": [
+        "source < 1280 px wide: regenerate at higher resolution"
+      ]
+    },
+    {
+      "id": "social-content",
+      "output": "public/images/social-content.webp",
+      "placement": "Services — Campus Storytelling",
+      "aspect": "4:3",
+      "priority": 2,
+      "status": "generated",
+      "type": "image",
+      "files": [
+        "public/images/social-content-640.webp",
+        "public/images/social-content-1024.webp"
+      ],
+      "width": 1200,
+      "height": 896,
+      "blurDataURL": "data:image/jpeg;base64,/9j/2wBDABQODxIPDRQSEBIXFRQYHjIhHhwcHj0sLiQySUBMS0dARkVQWnNiUFVtVkVGZIhlbXd7gYKBTmCNl4x9lnN+gXz/2wBDARUXFx4aHjshITt8U0ZTfHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHz/wAARCAASABgDASIAAhEBAxEB/8QAGAABAQEBAQAAAAAAAAAAAAAAAAQDAQX/xAAkEAACAgICAQMFAAAAAAAAAAABAgADBBESITFRcYEFM0Jhkf/EABcBAQEBAQAAAAAAAAAAAAAAAAACAQP/xAAYEQEBAQEBAAAAAAAAAAAAAAAAARECIf/aAAwDAQACEQMRAD8AzwRXgXrcHDuiggKdDvyDKkz8Y5AYr97ov0deT4/syx8Wyx61vCIgfRAGzx1uQNjuWvr2rMctUWwdKD7/ADOU58XapsY5Ay0Zg7fiW771sERMMuq7GsHBQ/IbbgOOx6e8RmMerQSNSpwCnYB6B+fWIlDlqg/T3JA2GGv1EREK/9k=",
+      "warnings": [
+        "source < 1280 px wide: regenerate at higher resolution"
+      ]
+    },
+    {
+      "id": "college-event",
+      "output": "public/images/college-event.webp",
+      "placement": "Services — Campus Events",
+      "aspect": "16:9",
+      "priority": 2,
+      "status": "generated",
+      "type": "image",
+      "files": [
+        "public/images/college-event-640.webp",
+        "public/images/college-event-1024.webp",
+        "public/images/college-event-1280.webp"
+      ],
+      "width": 1376,
+      "height": 768,
+      "blurDataURL": "data:image/jpeg;base64,/9j/2wBDABQODxIPDRQSEBIXFRQYHjIhHhwcHj0sLiQySUBMS0dARkVQWnNiUFVtVkVGZIhlbXd7gYKBTmCNl4x9lnN+gXz/2wBDARUXFx4aHjshITt8U0ZTfHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHz/wAARCAANABgDASIAAhEBAxEB/8QAFwAAAwEAAAAAAAAAAAAAAAAAAAQFBv/EACEQAAEDBAIDAQAAAAAAAAAAAAEAAhEDBBIhBUEiMWFC/8QAFQEBAQAAAAAAAAAAAAAAAAAAAQL/xAAXEQEBAQEAAAAAAAAAAAAAAAAAAREx/9oADAMBAAIRAxEAPwBO2uagnJxDwIEfY9qlbcs+iGhr8QR5T2Vl7Wu7NpOw54loMA6ITj/DjLes3TozP3ZU2K1Vr8mXGciRvvtCRsbBl9TNYvfTdH5M7I+oTg6//9k=",
+      "warnings": []
+    },
+    {
+      "id": "sports-campus",
+      "output": "public/images/sports-campus.webp",
+      "placement": "Campus life gallery",
+      "aspect": "4:3",
+      "priority": 3,
+      "status": "generated",
+      "type": "image",
+      "files": [
+        "public/images/sports-campus-640.webp",
+        "public/images/sports-campus-1024.webp"
+      ],
+      "width": 1200,
+      "height": 896,
+      "blurDataURL": "data:image/jpeg;base64,/9j/2wBDABQODxIPDRQSEBIXFRQYHjIhHhwcHj0sLiQySUBMS0dARkVQWnNiUFVtVkVGZIhlbXd7gYKBTmCNl4x9lnN+gXz/2wBDARUXFx4aHjshITt8U0ZTfHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHz/wAARCAASABgDASIAAhEBAxEB/8QAFwABAAMAAAAAAAAAAAAAAAAAAAMEBf/EACEQAAICAgICAwEAAAAAAAAAAAECAAMREgQhMXETMlGx/8QAFwEAAwEAAAAAAAAAAAAAAAAAAAIDAf/EABgRAQEBAQEAAAAAAAAAAAAAAAEAAhJC/9oADAMBAAIRAxEAPwDE49ljuERRk4HqbtHHB1rsZa7MDVlbI9mZ1PC+I7ZTYeBk+ZfoRwiWNoGxg9Z7/ZHWFmEqNqot1y3MGGpCt39s+Yk93E3d8MpO2Ov7E0zDzTIMoc9y1WAEGABESnmkUdsRESG//9k=",
+      "warnings": [
+        "source < 1280 px wide: regenerate at higher resolution"
+      ]
+    },
+    {
+      "id": "career-guidance",
+      "output": "public/images/career-guidance.webp",
+      "placement": "Program launches / Services",
+      "aspect": "4:3",
+      "priority": 3,
+      "status": "generated",
+      "type": "image",
+      "files": [
+        "public/images/career-guidance-640.webp",
+        "public/images/career-guidance-1024.webp"
+      ],
+      "width": 1200,
+      "height": 896,
+      "blurDataURL": "data:image/jpeg;base64,/9j/2wBDABQODxIPDRQSEBIXFRQYHjIhHhwcHj0sLiQySUBMS0dARkVQWnNiUFVtVkVGZIhlbXd7gYKBTmCNl4x9lnN+gXz/2wBDARUXFx4aHjshITt8U0ZTfHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHz/wAARCAASABgDASIAAhEBAxEB/8QAGAABAAMBAAAAAAAAAAAAAAAAAAIFBgT/xAAmEAACAQMEAQMFAAAAAAAAAAABAgMABBEFEiExQRNhoRQyQnGR/8QAFwEBAAMAAAAAAAAAAAAAAAAAAQACA//EABkRAQADAQEAAAAAAAAAAAAAAAABAhExIf/aAAwDAQACEQMRAD8AununKSAZIbv+CoqgljkLBdwH4/o1mYJ5ri4S5knO05xGWICnwffv4q4MFxYwyTM01yHKkpEORge/issnfSrLXR5r2ximlv5sOudgHA+aVw/XehB6aXFxCokDBGQHaR15pV0xDQXcazbYZvux345rb3BOw80pRJhn9WjR7R2dFYjokZxSlKKcNuv/2Q==",
+      "warnings": [
+        "source < 1280 px wide: regenerate at higher resolution"
+      ]
+    },
+    {
+      "id": "research",
+      "output": "public/images/research.webp",
+      "placement": "Campus storytelling",
+      "aspect": "4:3",
+      "priority": 3,
+      "status": "generated",
+      "type": "image",
+      "files": [
+        "public/images/research-640.webp",
+        "public/images/research-1024.webp"
+      ],
+      "width": 1200,
+      "height": 896,
+      "blurDataURL": "data:image/jpeg;base64,/9j/2wBDABQODxIPDRQSEBIXFRQYHjIhHhwcHj0sLiQySUBMS0dARkVQWnNiUFVtVkVGZIhlbXd7gYKBTmCNl4x9lnN+gXz/2wBDARUXFx4aHjshITt8U0ZTfHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHz/wAARCAASABgDASIAAhEBAxEB/8QAGQABAAMBAQAAAAAAAAAAAAAAAAIDBAUG/8QAJBAAAgEEAAUFAAAAAAAAAAAAAQIDAAQREhMhIlFhBUFigeH/xAAXAQADAQAAAAAAAAAAAAAAAAAAAQID/8QAFxEBAQEBAAAAAAAAAAAAAAAAAAERMf/aAAwDAQACEQMRAD8A2Wu0kwdnfZcAkE5xVryKq8MzvsY2wC/yry89zdm70mWSIRqXUbEFfPKuxJMFgRzxCyxkBsZOSM/lZZYvVdl6kJbyWFUZCEfDB+1KjfXEMAjEMbJoCNkAJO3ntSjC1itSRfAg4Ig5H7qd9LJxIDu2QcA5pSqK8Rg6JZynScEZHL3FKUpXqpx//9k=",
+      "warnings": [
+        "source < 1280 px wide: regenerate at higher resolution"
+      ]
+    },
+    {
+      "id": "contact-banner",
+      "output": "public/images/contact-banner.webp",
+      "placement": "Contact page CTA backdrop",
+      "aspect": "16:9",
+      "priority": 2,
+      "status": "generated",
+      "type": "image",
+      "files": [
+        "public/images/contact-banner-640.webp",
+        "public/images/contact-banner-1024.webp",
+        "public/images/contact-banner-1280.webp"
+      ],
+      "width": 1376,
+      "height": 768,
+      "blurDataURL": "data:image/jpeg;base64,/9j/2wBDABQODxIPDRQSEBIXFRQYHjIhHhwcHj0sLiQySUBMS0dARkVQWnNiUFVtVkVGZIhlbXd7gYKBTmCNl4x9lnN+gXz/2wBDARUXFx4aHjshITt8U0ZTfHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHz/wAARCAANABgDASIAAhEBAxEB/8QAGAAAAwEBAAAAAAAAAAAAAAAAAAQFAQP/xAAhEAACAgMAAQUBAAAAAAAAAAABAgMRAAQhMRITMkFhof/EABcBAAMBAAAAAAAAAAAAAAAAAAABAgP/xAAYEQEBAQEBAAAAAAAAAAAAAAABABEhMf/aAAwDAQACEQMRAD8A1ticbChtVyAhVqUnvcW29OdyzLFJRJNAdxyLccRj0qBy6PjOh2JWBt659D9zEK3tN0PcjDSMoDivnwf3DKLqZI5FkdmC3w+MMAzyWX//2Q==",
+      "warnings": []
+    },
+    {
+      "id": "hero-creator-agency",
+      "output": "public/images/hero-creator-agency.webp",
+      "placement": "Multi-vertical Hero Backdrop (Brands & Creators)",
+      "aspect": "16:9",
+      "priority": 1,
+      "status": "pending",
+      "type": "image"
+    },
+    {
+      "id": "influencer-event-stage",
+      "output": "public/images/influencer-event-stage.webp",
+      "placement": "Influencer & Live Events Vertical",
+      "aspect": "16:9",
+      "priority": 1,
+      "status": "pending",
+      "type": "image"
+    },
+    {
+      "id": "brand-product-shoot",
+      "output": "public/images/brand-product-shoot.webp",
+      "placement": "Brand & Product Launch Vertical",
+      "aspect": "4:3",
+      "priority": 2,
+      "status": "pending",
+      "type": "image"
+    },
+    {
+      "id": "live-activation-crowd",
+      "output": "public/images/live-activation-crowd.webp",
+      "placement": "Pop-up & Creator Meetup Showcase",
+      "aspect": "4:3",
+      "priority": 2,
+      "status": "pending",
+      "type": "image"
+    }
+  ],
+  "videos": [
+    {
+      "id": "video-hero-campus-opening",
+      "output": "public/videos/hero-campus-opening.mp4",
+      "placement": "Home hero scene 1 (0-6s)",
+      "priority": 1,
+      "status": "generated",
+      "type": "video",
+      "files": [
+        "public/videos/hero-campus-opening.mp4"
+      ],
+      "warnings": [
+        "ffmpeg not on PATH: copied source MP4 directly without WebM/poster transcode",
+        "mp4 > 6 MB: shorten clip or transcode with ffmpeg"
+      ]
+    },
+    {
+      "id": "video-hero-student-walk",
+      "output": "public/videos/hero-student-walk.mp4",
+      "placement": "Home hero scene 2 (6-12s)",
+      "priority": 1,
+      "status": "generated",
+      "type": "video",
+      "files": [
+        "public/videos/hero-student-walk.mp4"
+      ],
+      "warnings": [
+        "ffmpeg not on PATH: copied source MP4 directly without WebM/poster transcode"
+      ]
+    },
+    {
+      "id": "video-hero-learning",
+      "output": "public/videos/hero-learning.mp4",
+      "placement": "Home hero scene 3 (12-18s)",
+      "priority": 1,
+      "status": "generated",
+      "type": "video",
+      "files": [
+        "public/videos/hero-learning.mp4"
+      ],
+      "warnings": [
+        "ffmpeg not on PATH: copied source MP4 directly without WebM/poster transcode"
+      ]
+    },
+    {
+      "id": "video-hero-creation",
+      "output": "public/videos/hero-creation.mp4",
+      "placement": "Home hero scene 4 (18-24s)",
+      "priority": 1,
+      "status": "generated",
+      "type": "video",
+      "files": [
+        "public/videos/hero-creation.mp4"
+      ],
+      "warnings": [
+        "ffmpeg not on PATH: copied source MP4 directly without WebM/poster transcode"
+      ]
+    },
+    {
+      "id": "video-hero-loop-close",
+      "output": "public/videos/hero-loop-close.mp4",
+      "placement": "Home hero scene 5 (24-30s)",
+      "priority": 1,
+      "status": "generated",
+      "type": "video",
+      "files": [
+        "public/videos/hero-loop-close.mp4"
+      ],
+      "warnings": [
+        "ffmpeg not on PATH: copied source MP4 directly without WebM/poster transcode"
+      ]
+    },
+    {
+      "id": "video-campus-tour",
+      "output": "public/videos/campus-tour.mp4",
+      "placement": "Services — Campus Storytelling",
+      "priority": 2,
+      "status": "generated",
+      "type": "video",
+      "files": [
+        "public/videos/campus-tour.mp4"
+      ],
+      "warnings": [
+        "ffmpeg not on PATH: copied source MP4 directly without WebM/poster transcode"
+      ]
+    },
+    {
+      "id": "video-admissions-story",
+      "output": "public/videos/admissions-story.mp4",
+      "placement": "Services — Admissions Awareness",
+      "priority": 2,
+      "status": "generated",
+      "type": "video",
+      "files": [
+        "public/videos/admissions-story.mp4"
+      ],
+      "warnings": [
+        "ffmpeg not on PATH: copied source MP4 directly without WebM/poster transcode"
+      ]
+    },
+    {
+      "id": "video-social-campaign",
+      "output": "public/videos/social-campaign.mp4",
+      "placement": "Services — Social Content",
+      "priority": 2,
+      "status": "generated",
+      "type": "video",
+      "files": [
+        "public/videos/social-campaign.mp4"
+      ],
+      "warnings": [
+        "ffmpeg not on PATH: copied source MP4 directly without WebM/poster transcode"
+      ]
+    },
+    {
+      "id": "video-graduation-story",
+      "output": "public/videos/graduation-story.mp4",
+      "placement": "Home / About outcomes highlight",
+      "priority": 3,
+      "status": "generated",
+      "type": "video",
+      "files": [
+        "public/videos/graduation-story.mp4"
+      ],
+      "warnings": [
+        "ffmpeg not on PATH: copied source MP4 directly without WebM/poster transcode"
+      ]
+    },
+    {
+      "id": "video-event-highlight",
+      "output": "public/videos/event-highlight.mp4",
+      "placement": "Services — Campus Events",
+      "priority": 2,
+      "status": "generated",
+      "type": "video",
+      "files": [
+        "public/videos/event-highlight.mp4"
+      ],
+      "warnings": [
+        "ffmpeg not on PATH: copied source MP4 directly without WebM/poster transcode"
+      ]
+    },
+    {
+      "id": "video-hero-mobile",
+      "output": "public/videos/hero-mobile.mp4",
+      "placement": "Home hero mobile video",
+      "priority": 1,
+      "status": "generated",
+      "type": "video",
+      "files": [
+        "public/videos/hero-mobile.mp4"
+      ],
+      "warnings": [
+        "ffmpeg not on PATH: copied source MP4 directly without WebM/poster transcode"
+      ]
+    },
+    {
+      "id": "video-hero-brand-studio",
+      "output": "public/videos/hero-brand-studio.mp4",
+      "placement": "Multi-vertical Hero Ambient Studio Loop",
+      "priority": 1,
+      "status": "pending",
+      "type": "video"
+    },
+    {
+      "id": "video-influencer-summit",
+      "output": "public/videos/influencer-summit.mp4",
+      "placement": "Influencer & Live Events Showcase Video",
+      "priority": 1,
+      "status": "pending",
+      "type": "video"
+    },
+    {
+      "id": "video-brand-launch-reel",
+      "output": "public/videos/brand-launch-reel.mp4",
+      "placement": "Brand & Product Launch Preview Video",
+      "priority": 2,
+      "status": "pending",
+      "type": "video"
+    }
+  ]
+}

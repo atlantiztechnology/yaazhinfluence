@@ -1,0 +1,19 @@
+{
+  "id": "classroom",
+  "type": "image",
+  "status": "generated",
+  "sha256": "2d436fd80a0c28558a1961c2fd7c9afa7104081ddf71ef6504b1ade25586c890",
+  "source": "classroom.png",
+  "outputs": [
+    "public/images/classroom-640.webp",
+    "public/images/classroom-1024.webp"
+  ],
+  "width": 1200,
+  "height": 896,
+  "blurDataURL": "data:image/jpeg;base64,/9j/2wBDABQODxIPDRQSEBIXFRQYHjIhHhwcHj0sLiQySUBMS0dARkVQWnNiUFVtVkVGZIhlbXd7gYKBTmCNl4x9lnN+gXz/2wBDARUXFx4aHjshITt8U0ZTfHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHz/wAARCAASABgDASIAAhEBAxEB/8QAGAABAAMBAAAAAAAAAAAAAAAAAAMFBgT/xAAkEAACAQQBBAIDAAAAAAAAAAABAgMABBEhEgUTIkFRYSMxcf/EABYBAQEBAAAAAAAAAAAAAAAAAAIBA//EABkRAQEAAwEAAAAAAAAAAAAAAAABAxExMv/aAAwDAQACEQMRAD8AsYbhO0iCQ8SpAHL+H3TuRmNh3gQnLejisvFcESW0Nocs55Evph9b181LLI9tEisjCYsFJk/QGfj1WVhrTqHUOJ42zAqFGSRjeM0rjmjuUhY2ymdm8ycKVU4GvvNKU0l3GccnuNv1W3tfy9IjaTzOBtt0pUyeVx9V7DgCE8RzbQ1SlKJV/9k=",
+  "warnings": [
+    "source < 1280 px wide: regenerate at higher resolution"
+  ],
+  "agent": "lane-a",
+  "at": "2026-12-03T19:03:29.991Z"
+}

@@ -1,0 +1,15 @@
+{
+  "id": "video-event-highlight",
+  "type": "video",
+  "status": "generated",
+  "sha256": "489dc844b860e89e9f64ef789eede5318694918f78e64b33525d66630bec71f3",
+  "source": "video-event-highlight.mp4",
+  "outputs": [
+    "public/videos/event-highlight.mp4"
+  ],
+  "warnings": [
+    "ffmpeg not on PATH: copied source MP4 directly without WebM/poster transcode"
+  ],
+  "agent": "lane-c",
+  "at": "2026-12-04T01:02:45.929Z"
+}

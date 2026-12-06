@@ -1,0 +1,19 @@
+{
+  "id": "campus-filming",
+  "type": "image",
+  "status": "generated",
+  "sha256": "a9534be509e0386e292baa1f591b4c8fafeea5d9cea85561dc760fe9aee627eb",
+  "source": "campus-filming.png",
+  "outputs": [
+    "public/images/campus-filming-640.webp",
+    "public/images/campus-filming-1024.webp"
+  ],
+  "width": 1200,
+  "height": 896,
+  "blurDataURL": "data:image/jpeg;base64,/9j/2wBDABQODxIPDRQSEBIXFRQYHjIhHhwcHj0sLiQySUBMS0dARkVQWnNiUFVtVkVGZIhlbXd7gYKBTmCNl4x9lnN+gXz/2wBDARUXFx4aHjshITt8U0ZTfHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHz/wAARCAASABgDASIAAhEBAxEB/8QAGgABAAIDAQAAAAAAAAAAAAAAAAQGAQIDBf/EACUQAAIBAwQBBAMAAAAAAAAAAAECAwAEEQUSITEiExVBYVFikf/EABcBAAMBAAAAAAAAAAAAAAAAAAACAwH/xAAYEQADAQEAAAAAAAAAAAAAAAAAAQIRMf/aAAwDAQACEQMRAD8A4PcTXNx4SRlYmbeioCCM8Z+scV6Huc8ipshaFG3KwLbhkVXtNmtl7dkcqfUyODz3n4qXo0piLTQxNJtB3OTkAZ+6k0M6N9QLyBXUOyg44HifzzSpZjuLm1kSON1ilIKbukT5P9pQo0HhXtOAMdzkA4Q1PkRVtJNqgeJ6H7GlKa+mSZ0iR2nUM7EAMBk9DHVKUqs8FZ//2Q==",
+  "warnings": [
+    "source < 1280 px wide: regenerate at higher resolution"
+  ],
+  "agent": "lane-b",
+  "at": "2026-12-03T19:15:04.654Z"
+}

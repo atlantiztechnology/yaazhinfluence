@@ -1,0 +1,15 @@
+{
+  "id": "video-graduation-story",
+  "type": "video",
+  "status": "generated",
+  "sha256": "e7f26fd8456a047b3e0e45d67a60deaecf49bede3a07ed764858ea4e6bcaf84a",
+  "source": "video-graduation-story.mp4",
+  "outputs": [
+    "public/videos/graduation-story.mp4"
+  ],
+  "warnings": [
+    "ffmpeg not on PATH: copied source MP4 directly without WebM/poster transcode"
+  ],
+  "agent": "lane-c",
+  "at": "2026-12-04T01:02:45.598Z"
+}

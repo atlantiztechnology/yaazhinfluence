@@ -1,0 +1,16 @@
+{
+  "id": "video-hero-campus-opening",
+  "type": "video",
+  "status": "generated",
+  "sha256": "ac571e173af396e5a0d7d28e90718acacff5ed5d9a8369281bb6db75baf2e178",
+  "source": "video-hero-campus-opening.mp4",
+  "outputs": [
+    "public/videos/hero-campus-opening.mp4"
+  ],
+  "warnings": [
+    "ffmpeg not on PATH: copied source MP4 directly without WebM/poster transcode",
+    "mp4 > 6 MB: shorten clip or transcode with ffmpeg"
+  ],
+  "agent": "lane-a",
+  "at": "2026-12-03T19:02:27.531Z"
+}

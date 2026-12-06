@@ -1,0 +1,19 @@
+{
+  "id": "creative-team",
+  "type": "image",
+  "status": "generated",
+  "sha256": "1bce284c7395be006543247d234685cfd057473955344aa8e8e102ec9c49746e",
+  "source": "creative-team.png",
+  "outputs": [
+    "public/images/creative-team-640.webp",
+    "public/images/creative-team-1024.webp"
+  ],
+  "width": 1200,
+  "height": 896,
+  "blurDataURL": "data:image/jpeg;base64,/9j/2wBDABQODxIPDRQSEBIXFRQYHjIhHhwcHj0sLiQySUBMS0dARkVQWnNiUFVtVkVGZIhlbXd7gYKBTmCNl4x9lnN+gXz/2wBDARUXFx4aHjshITt8U0ZTfHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHz/wAARCAASABgDASIAAhEBAxEB/8QAFwABAQEBAAAAAAAAAAAAAAAAAAUDBP/EACYQAAEEAgECBgMAAAAAAAAAAAEAAgMRBCEFEkEGExQxYZEiUXH/xAAXAQEBAQEAAAAAAAAAAAAAAAAAAQID/8QAFhEBAQEAAAAAAAAAAAAAAAAAAAER/9oADAMBAAIRAxEAPwDrOVBDIPOniaXSDpp137KdNl4mTKzImke2NottHZNrDH4knkC+aQvB7NGiK7nttd7OOx2UHRNAOg2wTa54rebkIKkaDuBrXOvQr43/AD7RQsvGgx8jJfMJWGjWwCb70frSLWGrZc5rW9LiND2KYr3HkWAuJ/EjZ+URKIviUn11XppIA/SIisSv/9k=",
+  "warnings": [
+    "source < 1280 px wide: regenerate at higher resolution"
+  ],
+  "agent": "lane-a",
+  "at": "2026-12-03T19:03:31.988Z"
+}

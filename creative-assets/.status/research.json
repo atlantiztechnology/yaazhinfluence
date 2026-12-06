@@ -1,0 +1,19 @@
+{
+  "id": "research",
+  "type": "image",
+  "status": "generated",
+  "sha256": "c9347e71950feeee4172014881de418dbbc9c4ce60adee4610dc782dc2a4e04d",
+  "source": "research.png",
+  "outputs": [
+    "public/images/research-640.webp",
+    "public/images/research-1024.webp"
+  ],
+  "width": 1200,
+  "height": 896,
+  "blurDataURL": "data:image/jpeg;base64,/9j/2wBDABQODxIPDRQSEBIXFRQYHjIhHhwcHj0sLiQySUBMS0dARkVQWnNiUFVtVkVGZIhlbXd7gYKBTmCNl4x9lnN+gXz/2wBDARUXFx4aHjshITt8U0ZTfHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHz/wAARCAASABgDASIAAhEBAxEB/8QAGQABAAMBAQAAAAAAAAAAAAAAAAIDBAUG/8QAJBAAAgEEAAUFAAAAAAAAAAAAAQIDAAQREhMhIlFhBUFigeH/xAAXAQADAQAAAAAAAAAAAAAAAAAAAQID/8QAFxEBAQEBAAAAAAAAAAAAAAAAAAERMf/aAAwDAQACEQMRAD8A2Wu0kwdnfZcAkE5xVryKq8MzvsY2wC/yry89zdm70mWSIRqXUbEFfPKuxJMFgRzxCyxkBsZOSM/lZZYvVdl6kJbyWFUZCEfDB+1KjfXEMAjEMbJoCNkAJO3ntSjC1itSRfAg4Ig5H7qd9LJxIDu2QcA5pSqK8Rg6JZynScEZHL3FKUpXqpx//9k=",
+  "warnings": [
+    "source < 1280 px wide: regenerate at higher resolution"
+  ],
+  "agent": "lane-b",
+  "at": "2026-12-03T19:15:13.909Z"
+}

@@ -1,0 +1,15 @@
+{
+  "id": "video-hero-loop-close",
+  "type": "video",
+  "status": "generated",
+  "sha256": "ec2c790a832fb5094ca754b50b4989e6e355c2db9aa17ab47b87f5b354348323",
+  "source": "video-hero-loop-close.mp4",
+  "outputs": [
+    "public/videos/hero-loop-close.mp4"
+  ],
+  "warnings": [
+    "ffmpeg not on PATH: copied source MP4 directly without WebM/poster transcode"
+  ],
+  "agent": "lane-b",
+  "at": "2026-12-03T19:15:03.276Z"
+}

@@ -1,0 +1,19 @@
+{
+  "id": "campaign-planning",
+  "type": "image",
+  "status": "generated",
+  "sha256": "beef3b746ef725542e474f063d184cc652d48fa55936285554b015f9d21ce6dd",
+  "source": "campaign-planning.png",
+  "outputs": [
+    "public/images/campaign-planning-640.webp",
+    "public/images/campaign-planning-1024.webp"
+  ],
+  "width": 1200,
+  "height": 896,
+  "blurDataURL": "data:image/jpeg;base64,/9j/2wBDABQODxIPDRQSEBIXFRQYHjIhHhwcHj0sLiQySUBMS0dARkVQWnNiUFVtVkVGZIhlbXd7gYKBTmCNl4x9lnN+gXz/2wBDARUXFx4aHjshITt8U0ZTfHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHz/wAARCAASABgDASIAAhEBAxEB/8QAGQABAAIDAAAAAAAAAAAAAAAAAAIDAQQG/8QAKBAAAQQBAwMCBwAAAAAAAAAAAQACAxEEBRIhEzFBIiMyQmFxcqHR/8QAFgEBAQEAAAAAAAAAAAAAAAAAAgMA/8QAGhEBAQADAQEAAAAAAAAAAAAAAQACMUERUf/aAAwDAQACEQMRAD8A3pNS2lsLGdNzQN1j4fsg6eTI3Ilyy5rPVVACx2VUOmsne2eaeRzx8zTV+UmyhHJNDtvpH09q5HfspJ1mPyhp8GdkZMmVIS1hf7dGiBf7FePqihBrE0Z2v2xNk4jc8cB38Rbwsqcua60oNCR9fkVXNkTACppBz4cURE3PliZ7jkTMLiWtsgXwERFfDVLPd//Z",
+  "warnings": [
+    "source < 1280 px wide: regenerate at higher resolution"
+  ],
+  "agent": "lane-b",
+  "at": "2026-12-03T19:15:09.600Z"
+}

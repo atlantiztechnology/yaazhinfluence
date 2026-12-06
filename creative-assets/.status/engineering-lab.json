@@ -1,0 +1,19 @@
+{
+  "id": "engineering-lab",
+  "type": "image",
+  "status": "generated",
+  "sha256": "08eadf55b04f6c24b31faba702967828d004f5db68571308d517d6ebc2dcfc05",
+  "source": "engineering-lab.png",
+  "outputs": [
+    "public/images/engineering-lab-640.webp",
+    "public/images/engineering-lab-1024.webp"
+  ],
+  "width": 1200,
+  "height": 896,
+  "blurDataURL": "data:image/jpeg;base64,/9j/2wBDABQODxIPDRQSEBIXFRQYHjIhHhwcHj0sLiQySUBMS0dARkVQWnNiUFVtVkVGZIhlbXd7gYKBTmCNl4x9lnN+gXz/2wBDARUXFx4aHjshITt8U0ZTfHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHz/wAARCAASABgDASIAAhEBAxEB/8QAGAABAQEBAQAAAAAAAAAAAAAAAAUDBgT/xAAmEAACAgIBAwQCAwAAAAAAAAABAgMRAAQxBSFBEhMiURUjYYGy/8QAFgEBAQEAAAAAAAAAAAAAAAAAAQAC/8QAGBEBAQEBAQAAAAAAAAAAAAAAAAExESH/2gAMAwEAAhEDEQA/AK+xsLHqSOxtVUNxV5h+R15unszGljQEnsefA/nOZvdnWIxxyekNVnixxz4756NVH6dI7yQIQfjZWwBfknzmeF0iFNuJJoJB7RsUADZB+8ZCO62lPCNRV/czs612ogdv6N4y8SvMS3Sg7G39sN6jzf3mGkok6ZIXAY05+QvGMLpmIvHUYR4pv8DGMZUR/9k=",
+  "warnings": [
+    "source < 1280 px wide: regenerate at higher resolution"
+  ],
+  "agent": "lane-b",
+  "at": "2026-12-03T19:15:07.517Z"
+}

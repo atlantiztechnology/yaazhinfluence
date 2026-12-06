@@ -1,0 +1,19 @@
+{
+  "id": "student-life",
+  "type": "image",
+  "status": "generated",
+  "sha256": "d8a45a6a3740eaffe2643e9ad52f1403a162de35c0d1b928dc1945cf10f1340f",
+  "source": "student-life.png",
+  "outputs": [
+    "public/images/student-life-640.webp",
+    "public/images/student-life-1024.webp"
+  ],
+  "width": 1200,
+  "height": 896,
+  "blurDataURL": "data:image/jpeg;base64,/9j/2wBDABQODxIPDRQSEBIXFRQYHjIhHhwcHj0sLiQySUBMS0dARkVQWnNiUFVtVkVGZIhlbXd7gYKBTmCNl4x9lnN+gXz/2wBDARUXFx4aHjshITt8U0ZTfHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHz/wAARCAASABgDASIAAhEBAxEB/8QAGAABAQEBAQAAAAAAAAAAAAAAAAMFAgT/xAAlEAABBAECBQUAAAAAAAAAAAABAAIDEQQSIQUTIjFRFEFhYsH/xAAXAQADAQAAAAAAAAAAAAAAAAABAgMA/8QAGREAAwADAAAAAAAAAAAAAAAAAAECETFB/9oADAMBAAIRAxEAPwDy4OT6eHqOktBNO2Wlj8cllikLHEcui5wNhZ+Hk43EXSwGJkAAtlkAh3mzXbwq4WA+FuXHE/SNNOc42HXe9jY1+pGhkzvI5uQHUQQ7eyQe6LOfPI/iMkmKGSCUtbpZdfCKNRWeBVJkZ2M5ecdLbDSbr7BRlcWwY2kkWBdHvsiKzATb0Txaenf2REQrZoP/2Q==",
+  "warnings": [
+    "source < 1280 px wide: regenerate at higher resolution"
+  ],
+  "agent": "lane-b",
+  "at": "2026-12-03T19:15:06.587Z"
+}

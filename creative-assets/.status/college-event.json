@@ -1,0 +1,18 @@
+{
+  "id": "college-event",
+  "type": "image",
+  "status": "generated",
+  "sha256": "57ac058982c441ced587d805e171b12c5e88169913ba6c4f0b6bedbb1f1b9ed1",
+  "source": "college-event.png",
+  "outputs": [
+    "public/images/college-event-640.webp",
+    "public/images/college-event-1024.webp",
+    "public/images/college-event-1280.webp"
+  ],
+  "width": 1376,
+  "height": 768,
+  "blurDataURL": "data:image/jpeg;base64,/9j/2wBDABQODxIPDRQSEBIXFRQYHjIhHhwcHj0sLiQySUBMS0dARkVQWnNiUFVtVkVGZIhlbXd7gYKBTmCNl4x9lnN+gXz/2wBDARUXFx4aHjshITt8U0ZTfHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHz/wAARCAANABgDASIAAhEBAxEB/8QAFwAAAwEAAAAAAAAAAAAAAAAAAAQFBv/EACEQAAEDBAIDAQAAAAAAAAAAAAEAAhEDBBIhBUEiMWFC/8QAFQEBAQAAAAAAAAAAAAAAAAAAAQL/xAAXEQEBAQEAAAAAAAAAAAAAAAAAAREx/9oADAMBAAIRAxEAPwBO2uagnJxDwIEfY9qlbcs+iGhr8QR5T2Vl7Wu7NpOw54loMA6ITj/DjLes3TozP3ZU2K1Vr8mXGciRvvtCRsbBl9TNYvfTdH5M7I+oTg6//9k=",
+  "warnings": [],
+  "agent": "lane-a",
+  "at": "2026-12-03T19:03:29.000Z"
+}

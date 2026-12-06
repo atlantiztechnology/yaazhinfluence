@@ -1,0 +1,18 @@
+{
+  "id": "contact-banner",
+  "type": "image",
+  "status": "generated",
+  "sha256": "d0b6084adb5f6b706f63ae61dd3320a2eca39fb49e07930ce66c5152dd2f8919",
+  "source": "contact-banner.png",
+  "outputs": [
+    "public/images/contact-banner-640.webp",
+    "public/images/contact-banner-1024.webp",
+    "public/images/contact-banner-1280.webp"
+  ],
+  "width": 1376,
+  "height": 768,
+  "blurDataURL": "data:image/jpeg;base64,/9j/2wBDABQODxIPDRQSEBIXFRQYHjIhHhwcHj0sLiQySUBMS0dARkVQWnNiUFVtVkVGZIhlbXd7gYKBTmCNl4x9lnN+gXz/2wBDARUXFx4aHjshITt8U0ZTfHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHz/wAARCAANABgDASIAAhEBAxEB/8QAGAAAAwEBAAAAAAAAAAAAAAAAAAQFAQP/xAAhEAACAgMAAQUBAAAAAAAAAAABAgMRAAQhMRITMkFhof/EABcBAAMBAAAAAAAAAAAAAAAAAAABAgP/xAAYEQEBAQEBAAAAAAAAAAAAAAABABEhMf/aAAwDAQACEQMRAD8A1ticbChtVyAhVqUnvcW29OdyzLFJRJNAdxyLccRj0qBy6PjOh2JWBt659D9zEK3tN0PcjDSMoDivnwf3DKLqZI5FkdmC3w+MMAzyWX//2Q==",
+  "warnings": [],
+  "agent": "lane-a",
+  "at": "2026-12-03T19:03:33.540Z"
+}

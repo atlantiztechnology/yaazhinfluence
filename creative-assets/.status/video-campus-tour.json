@@ -1,0 +1,15 @@
+{
+  "id": "video-campus-tour",
+  "type": "video",
+  "status": "generated",
+  "sha256": "9b7ca76c4168ab72863e8569def466badb6813b3dcc3556fa2ed6d5a554f2280",
+  "source": "video-campus-tour.mp4",
+  "outputs": [
+    "public/videos/campus-tour.mp4"
+  ],
+  "warnings": [
+    "ffmpeg not on PATH: copied source MP4 directly without WebM/poster transcode"
+  ],
+  "agent": "lane-c",
+  "at": "2026-12-04T01:02:46.694Z"
+}

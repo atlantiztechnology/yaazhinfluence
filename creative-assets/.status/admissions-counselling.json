@@ -1,0 +1,19 @@
+{
+  "id": "admissions-counselling",
+  "type": "image",
+  "status": "generated",
+  "sha256": "d899ac5c2f0e852c8cca82854ee57c6ac540d917c2a9f87c1f6ba6d6c8d7def3",
+  "source": "admissions-counselling.png",
+  "outputs": [
+    "public/images/admissions-counselling-640.webp",
+    "public/images/admissions-counselling-1024.webp"
+  ],
+  "width": 1200,
+  "height": 896,
+  "blurDataURL": "data:image/jpeg;base64,/9j/2wBDABQODxIPDRQSEBIXFRQYHjIhHhwcHj0sLiQySUBMS0dARkVQWnNiUFVtVkVGZIhlbXd7gYKBTmCNl4x9lnN+gXz/2wBDARUXFx4aHjshITt8U0ZTfHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHz/wAARCAASABgDASIAAhEBAxEB/8QAFwABAQEBAAAAAAAAAAAAAAAAAAUGA//EACUQAAIBBAAFBQEAAAAAAAAAAAECAwAEESEFEhMxcRQVMkFhkf/EABYBAQEBAAAAAAAAAAAAAAAAAAIAAf/EABcRAQEBAQAAAAAAAAAAAAAAAAABESH/2gAMAwEAAhEDEQA/AJjTRwcXE6IUiJbkwvfOtVsBP0rfnJwAobf0AN1gZHma5ht3BUJtEz8c7rU28B9rmLZMrqSwVu+vNG6ooterdqRBIjMFDEo2xntSs8GjtreaNAVJBZyNHGcgfnilZlqvE3iIHp4zjeRv+1OpSonSB26VwOY4C6GaUpSg1//Z",
+  "warnings": [
+    "source < 1280 px wide: regenerate at higher resolution"
+  ],
+  "agent": "lane-a",
+  "at": "2026-12-03T19:03:27.739Z"
+}

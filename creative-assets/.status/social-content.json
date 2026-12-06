@@ -1,0 +1,19 @@
+{
+  "id": "social-content",
+  "type": "image",
+  "status": "generated",
+  "sha256": "d2b2bd83b674ad263928763e81bf44fed25694d88ca0d9610312e102942e9686",
+  "source": "social-content.png",
+  "outputs": [
+    "public/images/social-content-640.webp",
+    "public/images/social-content-1024.webp"
+  ],
+  "width": 1200,
+  "height": 896,
+  "blurDataURL": "data:image/jpeg;base64,/9j/2wBDABQODxIPDRQSEBIXFRQYHjIhHhwcHj0sLiQySUBMS0dARkVQWnNiUFVtVkVGZIhlbXd7gYKBTmCNl4x9lnN+gXz/2wBDARUXFx4aHjshITt8U0ZTfHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHz/wAARCAASABgDASIAAhEBAxEB/8QAGAABAQEBAQAAAAAAAAAAAAAAAAQDAQX/xAAkEAACAgICAQMFAAAAAAAAAAABAgADBBESITFRcYEFM0Jhkf/EABcBAQEBAQAAAAAAAAAAAAAAAAACAQP/xAAYEQEBAQEBAAAAAAAAAAAAAAAAARECIf/aAAwDAQACEQMRAD8AzwRXgXrcHDuiggKdDvyDKkz8Y5AYr97ov0deT4/syx8Wyx61vCIgfRAGzx1uQNjuWvr2rMctUWwdKD7/ADOU58XapsY5Ay0Zg7fiW771sERMMuq7GsHBQ/IbbgOOx6e8RmMerQSNSpwCnYB6B+fWIlDlqg/T3JA2GGv1EREK/9k=",
+  "warnings": [
+    "source < 1280 px wide: regenerate at higher resolution"
+  ],
+  "agent": "lane-a",
+  "at": "2026-12-03T19:03:30.977Z"
+}

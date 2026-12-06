@@ -1,0 +1,15 @@
+{
+  "id": "video-social-campaign",
+  "type": "video",
+  "status": "generated",
+  "sha256": "9dfafc71f41786fab0940a32885b15fd3746efb198f179950315e75c60295e58",
+  "source": "video-social-campaign.mp4",
+  "outputs": [
+    "public/videos/social-campaign.mp4"
+  ],
+  "warnings": [
+    "ffmpeg not on PATH: copied source MP4 directly without WebM/poster transcode"
+  ],
+  "agent": "lane-c",
+  "at": "2026-12-04T01:02:44.700Z"
+}

@@ -1,0 +1,19 @@
+{
+  "id": "sports-campus",
+  "type": "image",
+  "status": "generated",
+  "sha256": "e72dec7ab96262798720207cd4cc8a254533049a0ef41bb8ad1b1d72136b40a2",
+  "source": "sports-campus.png",
+  "outputs": [
+    "public/images/sports-campus-640.webp",
+    "public/images/sports-campus-1024.webp"
+  ],
+  "width": 1200,
+  "height": 896,
+  "blurDataURL": "data:image/jpeg;base64,/9j/2wBDABQODxIPDRQSEBIXFRQYHjIhHhwcHj0sLiQySUBMS0dARkVQWnNiUFVtVkVGZIhlbXd7gYKBTmCNl4x9lnN+gXz/2wBDARUXFx4aHjshITt8U0ZTfHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHz/wAARCAASABgDASIAAhEBAxEB/8QAFwABAAMAAAAAAAAAAAAAAAAAAAMEBf/EACEQAAICAgICAwEAAAAAAAAAAAECAAMREgQhMXETMlGx/8QAFwEAAwEAAAAAAAAAAAAAAAAAAAIDAf/EABgRAQEBAQEAAAAAAAAAAAAAAAEAAhJC/9oADAMBAAIRAxEAPwDE49ljuERRk4HqbtHHB1rsZa7MDVlbI9mZ1PC+I7ZTYeBk+ZfoRwiWNoGxg9Z7/ZHWFmEqNqot1y3MGGpCt39s+Yk93E3d8MpO2Ov7E0zDzTIMoc9y1WAEGABESnmkUdsRESG//9k=",
+  "warnings": [
+    "source < 1280 px wide: regenerate at higher resolution"
+  ],
+  "agent": "lane-b",
+  "at": "2026-12-03T19:15:10.650Z"
+}

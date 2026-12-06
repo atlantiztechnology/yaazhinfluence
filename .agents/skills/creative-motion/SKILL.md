@@ -1,0 +1,5 @@
+---
+name: creative-motion
+description: Design and implement polished accessible motion for the college marketing website.
+---
+Use motion only to guide attention, explain sequence or clarify state. Read the master prompt. Define durations: controls 180–250ms, cards 350–550ms, hero <=900ms. Prefer transform and opacity, stable layout, subtle easing and small stagger. Hero text and CTAs visible immediately; decorative elements may animate in. Use Motion for React and CSS; avoid unnecessary libraries. Respect prefers-reduced-motion via CSS and MotionConfig/useReducedMotion; no hidden content before hydration, no hover-only information. Scroll reveal once, accessible filter reflow, expansion with focus preservation. Test mobile, keyboard, low motion, navigation and CPU throttling where available. Capture actual screenshots, inspect traces and remove jank. Never animate fabricated metrics. Keep client islands small and avoid perpetual loops. Return changed files, animation rationale and verified results.

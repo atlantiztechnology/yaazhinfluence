@@ -1,0 +1,19 @@
+{
+  "id": "student-interview",
+  "type": "image",
+  "status": "generated",
+  "sha256": "329ee998b840f86862193a92c7236efe86965856193fa7cbb7b8d3dc85ceff16",
+  "source": "student-interview.png",
+  "outputs": [
+    "public/images/student-interview-640.webp",
+    "public/images/student-interview-1024.webp"
+  ],
+  "width": 1200,
+  "height": 896,
+  "blurDataURL": "data:image/jpeg;base64,/9j/2wBDABQODxIPDRQSEBIXFRQYHjIhHhwcHj0sLiQySUBMS0dARkVQWnNiUFVtVkVGZIhlbXd7gYKBTmCNl4x9lnN+gXz/2wBDARUXFx4aHjshITt8U0ZTfHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHz/wAARCAASABgDASIAAhEBAxEB/8QAFwABAQEBAAAAAAAAAAAAAAAAAAUEA//EACcQAAEDAwQBAwUAAAAAAAAAAAEAAgMEESEFEhNBIgYUUSMyYXLx/8QAFgEBAQEAAAAAAAAAAAAAAAAAAQID/8QAGREBAQADAQAAAAAAAAAAAAAAAAECEUEh/9oADAMBAAIRAxEAPwCU6qLZd9H4vd97bZVfS4oppvryGSoA3kZO0WOLrhotA2bZK6Szg0C9+v5hZKCd3NU8ZLJudrW5sC3IsfjpZ3FcyWKvUqajlsN5fPMdrh1gDKKbXQyVglEu5ssF3t8ck/FvyiJNwX1W9PgcLMdFS9G8tWrS7J92zJ/ZyItOp41UYDNUqmtAaBIAAOhuCIiIa//Z",
+  "warnings": [
+    "source < 1280 px wide: regenerate at higher resolution"
+  ],
+  "agent": "lane-b",
+  "at": "2026-12-03T19:15:05.624Z"
+}

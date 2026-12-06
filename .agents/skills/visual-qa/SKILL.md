@@ -1,0 +1,5 @@
+---
+name: visual-qa
+description: Inspect live pages with browser tools and improve responsive quality, accessibility and performance.
+---
+Read master prompt and design tokens. Start or reuse localhost server; never use personal browser profiles. Capture five routes at 360,390,768,1280,1440 widths; inspect full-page and critical viewport screenshots. Review composition, typography, whitespace, imagery, contrast, focus, overflow, layout shift, motion and CTA clarity. Compare screenshots with design intent rather than copying external sites. Inspect console/network and profile animation. Run Playwright and axe assertions for keyboard, menu, filters, expanded content, reduced motion, mock form delivery, error, spam. Check production build and report actual Lighthouse runs if available. Record findings by severity, route, viewport, evidence, expected behavior and fix. Retest after fixes; save screenshot paths and honest pass/fail/not-run report. No real emails, private screenshots or invented measurements.
